@@ -1,0 +1,113 @@
+![Lean Subscriptions](../assets/lean-subscriptions.png)
+
+# Lean Subscriptions for WooCommerce
+
+Recurring payments through Stripe, with a real WooCommerce order for every renewal.
+
+Turn any product into a monthly or yearly subscription. Stripe handles the schedule, retries and card updates; WooCommerce keeps a renewal order for every payment, so emails, reports and invoices keep working.
+
+**[Get Lean Subscriptions](https://leanextensions.com/plugins/subscriptions/)** · [Full documentation](https://leanextensions.com/docs/subscriptions/) · [Compare with WooCommerce Subscriptions](https://leanextensions.com/compare/woocommerce-subscriptions/)
+
+## Features
+
+- A renewal order in WooCommerce for every payment
+- Customers cancel, resume and update their card in My Account
+- Subscriptions list with status filters and "cancel now"
+- Subscribe buttons anywhere with a shortcode or a link
+- Developer hooks for every lifecycle event
+- Works with Lean Product Add-Ons and Lean Memberships
+- Card details never touch your site
+
+## Requirements
+
+- Version 1.2.0
+- WordPress 6.2 or later
+- PHP 7.4 or later
+- WooCommerce 8.0 or later
+- Block and classic checkout, HPOS compatible
+
+## Page builders
+
+Works with Elementor, Bricks and the block editor (shortcode and links).
+
+- Put Subscribe buttons on any Elementor, Bricks or block editor page or pricing table with `[lsub_subscribe product="123"]`.
+- Or link any button straight to checkout: `?lsub_subscribe=123` (add `&billing=year` for yearly).
+
+## Setting up
+
+1. Make sure you have a Stripe account. If the WooCommerce Stripe Payment Gateway plugin is set up, its keys are used automatically.
+2. Go to **Lean > Subscriptions**. If no key was found, paste your Stripe secret key.
+3. Click **Connect webhook**, so renewals, failed payments and cancellations sync on their own.
+4. Edit a simple product, open the **General** tab and tick **Subscription**. The regular price is the monthly price.
+5. Optional: add a **Yearly price**, a **Minimum term** or a trial period.
+6. In the Stripe Dashboard open **Settings > Billing > Customer portal** and press Save once, so customers can update their card.
+
+## How billing works
+
+Stripe Billing runs the schedule, the retries and card updates. Lean Subscriptions creates a normal WooCommerce renewal order for every payment, so emails, reports and invoice plugins keep working.
+
+- Billing periods: monthly, yearly, weekly or daily, or monthly and yearly on the same product
+- Failed payments put the subscription on hold while Stripe retries
+- A daily check compares every subscription with Stripe and creates any renewal order a missed webhook would have created
+- Price changes apply to new subscribers; existing subscribers keep the price they signed up at
+
+## Customers and My Account
+
+Customers see every subscription under **My Account > Subscriptions**, where they can cancel, resume and update their card. Card details are stored by Stripe and never reach your site.
+
+
+## Managing subscriptions
+
+The list under **Lean > Subscriptions** has status filters (active, on hold, pending cancel, cancelled) and a **Cancel now** action.
+
+
+## Testing
+
+Switch **Mode** to **Test**, paste a test secret key (sk_test_…), click **Connect webhook**, and subscribe with the card 4242 4242 4242 4242.
+
+
+## Subscribe buttons anywhere
+
+Use the shortcode below in page builders and pricing tables, or link straight to checkout with `?lsub_subscribe=123` (add `&billing=year` for yearly). Normal add-to-cart links for subscription products are redirected automatically.
+
+
+## Shortcodes
+
+| Shortcode | What it does |
+|---|---|
+| `[lsub_subscribe product="123"]` | Monthly and yearly buttons for product 123 |
+| `[lsub_subscribe product="123" billing="month"]` | Monthly only |
+| `[lsub_subscribe product="123" billing="year" label="Go yearly"]` | Yearly only, with your own button text |
+
+## Developer hooks
+
+| Action | When |
+|---|---|
+| `lsub_subscription_activated( $subscription, $order )` | A new subscription is paid |
+| `lsub_subscription_renewed( $subscription, $order )` | A renewal payment succeeded |
+| `lsub_subscription_payment_failed( $subscription, $invoice )` | A payment failed |
+| `lsub_subscription_status_changed( $subscription, $old, $new )` | Any status change |
+
+## Questions
+
+**Which payment methods work?**  
+Anything Stripe Checkout supports for recurring payments in your country: cards, Apple Pay, Google Pay, Link and some bank debits.
+
+**Do I need the WooCommerce Stripe Payment Gateway plugin?**  
+No. If it is installed, its keys are reused. Otherwise paste your secret key in Lean > Subscriptions.
+
+**How do I stop licence keys or accounts being created twice?**  
+Renewal orders carry the meta `_lsub_renewal = yes`, so fulfilment code can skip them.
+
+**Where do I find my licence key?**  
+On your order confirmation, in the order email, and under My account > Licences on leanextensions.com.
+
+**How do I move a licence to another site?**  
+Deactivate it in Lean > Dashboard on the old site (or remove the site from My account), then activate it on the new one.
+
+**What happens when a yearly licence ends?**  
+The plugin keeps working exactly as before. You stop getting updates and support until you renew.
+
+## Pricing
+
+£54 a year, or £135 once with lifetime updates, for one site. 10 and 50 site plans are on the [pricing page](https://leanextensions.com/pricing/). The official WooCommerce Subscriptions costs £216 a year.

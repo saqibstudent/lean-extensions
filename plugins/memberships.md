@@ -1,0 +1,92 @@
+![Lean Memberships](../assets/lean-memberships.png)
+
+# Lean Memberships for WooCommerce
+
+Members-only content, products and prices, joined by buying or subscribing.
+
+Create a plan, choose what joins people to it, and decide what members get. Memberships follow orders and subscriptions automatically, so nobody keeps access they stopped paying for.
+
+**[Get Lean Memberships](https://leanextensions.com/plugins/memberships/)** · [Full documentation](https://leanextensions.com/docs/memberships/) · [Compare with WooCommerce Memberships](https://leanextensions.com/compare/woocommerce-memberships/)
+
+## Features
+
+- Members-only posts, pages, products and whole categories
+- Non-members see an excerpt and a Join button
+- Hide members-only products from the shop
+- Member prices: a percentage off everything or chosen categories
+- Partial content with a shortcode in any editor or builder
+- My Account > Memberships with status, end date and perks
+- Pause, cancel or reactivate any member in one click
+- Dashboard warning for plans nobody can buy yet
+
+## Requirements
+
+- Version 1.0.0
+- WordPress 6.4 or later
+- PHP 7.4 or later
+- WooCommerce 8.0 or later
+- Block and classic checkout, HPOS compatible
+
+## Page builders
+
+Works with Elementor, Bricks and the block editor (shortcode).
+
+- Restrict whole posts, pages, products or categories from their edit screen, whatever builder made them.
+- Hide part of a page by wrapping it in `[lean_members_only plan="12"]…[/lean_members_only]` in an Elementor or Bricks shortcode element or a block editor Shortcode block.
+
+## Setting up
+
+1. Go to **Lean > Memberships** and add a plan, for example "Gold".
+2. Choose how people join: buying a product you pick, subscribing with Lean Subscriptions, or being added by hand.
+3. Choose the perks: members-only content, members-only products, and a member discount.
+4. Mark posts, pages, products or whole categories as members-only in their edit screen.
+
+## How people join
+
+- **Buy a product**: for example "Gold membership – 1 year". Buying again adds more time.
+- **Subscribe** with Lean Subscriptions: active while the subscription is active, paused if a payment fails, ended when it ends.
+- **By hand** from Lean > Memberships.
+Refunded or cancelled orders end the membership. Memberships with an end date expire automatically.
+
+
+## What members get
+
+- **Members-only content**: non-members see a short excerpt and a "Join" button
+- **Members-only products**: non-members can't buy them, and you can hide them from the shop
+- **Member prices**: a percentage off all products or chosen categories, shown as "Member price" and applied in the basket
+- **Partial content**: wrap anything in the shortcode below
+
+## Managing members
+
+Lean > Memberships lists every member with filters by plan and status. Pause, cancel or reactivate with one click. Customers see their memberships, status, end date and perks under **My Account > Memberships**.
+
+
+## Shortcodes
+
+| Shortcode | What it does |
+|---|---|
+| `[lean_members_only plan="12"]…[/lean_members_only]` | Shows the content inside only to members of plan 12 |
+
+## Questions
+
+**Do shop managers see members-only content?**  
+Yes. Administrators and shop managers always see everything, so you can check pages while logged in.
+
+**Does the member discount apply to subscriptions?**  
+Member prices apply to products bought through the basket. Lean Subscriptions products are billed at their own price.
+
+**What about guest orders?**  
+A membership needs an account. If a guest buys a membership product, the order gets a note and you can add the membership once they have an account.
+
+**Where do I find my licence key?**  
+On your order confirmation, in the order email, and under My account > Licences on leanextensions.com.
+
+**How do I move a licence to another site?**  
+Deactivate it in Lean > Dashboard on the old site (or remove the site from My account), then activate it on the new one.
+
+**What happens when a yearly licence ends?**  
+The plugin keeps working exactly as before. You stop getting updates and support until you renew.
+
+## Pricing
+
+£39 a year, or £98 once with lifetime updates, for one site. 10 and 50 site plans are on the [pricing page](https://leanextensions.com/pricing/). The official WooCommerce Memberships costs £155 a year.

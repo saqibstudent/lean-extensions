@@ -1,0 +1,71 @@
+![Lean Checkout Fields](../assets/lean-checkout-fields.png)
+
+# Lean Checkout Fields for WooCommerce
+
+Your own checkout fields in the block checkout and the classic checkout.
+
+Add a gift message, a delivery date, a PO number or "How did you hear about us?". Each field works in the block checkout and the classic checkout, and the answers follow the order everywhere.
+
+**[Get Lean Checkout Fields](https://leanextensions.com/plugins/checkout-fields/)** · [Full documentation](https://leanextensions.com/docs/checkout-fields/) · [Compare with Checkout Field Editor](https://leanextensions.com/compare/checkout-field-editor/)
+
+## Features
+
+- Uses WooCommerce's own fields API for the block checkout
+- Required dropdowns never pre-select an answer
+- Answers on the order screen, thank-you page and My Account
+- Answers in order emails
+- Hide or make optional company, address line 2 and phone
+- Both checkouts save to the same place
+
+## Requirements
+
+- Version 1.0.0
+- WordPress 6.4 or later
+- PHP 7.4 or later
+- WooCommerce 8.9 or later
+- Block and classic checkout, HPOS compatible
+
+## Page builders
+
+Works with Block and classic checkout, any builder.
+
+- Fields are added to both the block checkout and the classic checkout, so they work whether your checkout page is built with the block editor, Elementor or Bricks.
+
+## Setting up
+
+1. Go to **Lean > Checkout Fields** and add a field.
+2. Choose the type (short text, long text, dropdown, tick box or date) and where it goes: contact details, billing or shipping address, or order notes.
+3. Mark it required or optional, add a placeholder and help text, and reorder with the arrows.
+4. Optional: hide or make optional the company name, address line 2 and phone number.
+
+## Both checkouts
+
+Each field is added to the block checkout with WooCommerce's own fields API, and to the classic checkout with the classic hooks. The answer is saved in the same place either way.
+
+
+## Where answers show
+
+- The order screen in the admin
+- Order emails to you and the customer
+- The thank-you page and My Account > Orders
+
+## Questions
+
+**What happens to answers if I delete a field?**  
+Answers already saved on orders stay on those orders.
+
+**Does a long text field work in the block checkout?**  
+The block checkout has no multi-line box, so it shows as a single line there.
+
+**Where do I find my licence key?**  
+On your order confirmation, in the order email, and under My account > Licences on leanextensions.com.
+
+**How do I move a licence to another site?**  
+Deactivate it in Lean > Dashboard on the old site (or remove the site from My account), then activate it on the new one.
+
+**What happens when a yearly licence ends?**  
+The plugin keeps working exactly as before. You stop getting updates and support until you renew.
+
+## Pricing
+
+£10 a year, or £25 once with lifetime updates, for one site. 10 and 50 site plans are on the [pricing page](https://leanextensions.com/pricing/). The official Checkout Field Editor costs £38 a year.

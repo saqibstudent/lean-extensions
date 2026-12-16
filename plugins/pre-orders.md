@@ -1,0 +1,77 @@
+![Lean Pre-Orders](../assets/lean-pre-orders.png)
+
+# Lean Pre-Orders for WooCommerce
+
+Take pre-orders before release and email customers when sold-out products return.
+
+Take pre-orders with a release date, paid now or paid at release. When something sells out, customers leave their email and get one message the moment it is back.
+
+**[Get Lean Pre-Orders](https://leanextensions.com/plugins/pre-orders/)** · [Full documentation](https://leanextensions.com/docs/pre-orders/) · [Compare with WooCommerce Pre-Orders](https://leanextensions.com/compare/woocommerce-pre-orders/)
+
+## Features
+
+- Pay-at-release works with any payment method
+- Keep pre-orders in their own checkout if you prefer
+- Customers can cancel only unpaid pre-orders
+- Orders with two pre-orders wait for the later one
+- See who is waiting for what, and email them by hand
+- Download each waiting list as a CSV
+- Works with the block checkout and the classic checkout
+
+## Requirements
+
+- Version 1.0.0
+- WordPress 6.4 or later
+- PHP 7.4 or later
+- WooCommerce 8.0 or later
+- Block and classic checkout, HPOS compatible
+
+## Page builders
+
+Works with Elementor, Bricks and the block editor.
+
+- The "Pre-order now" button, release date and back-in-stock form use WooCommerce's standard add-to-cart area, so they appear in Elementor, Bricks and block-theme product templates that include the add-to-cart element.
+
+## Setting up
+
+1. Edit a product, open the **Inventory** tab and tick **Pre-order**.
+2. Set a **Release date**, or leave it empty to release by hand.
+3. Optional: edit the "Pre-order now" button and the "Available from {date}" message in **Lean > Pre-Orders**.
+4. Back in stock emails work straight away on out-of-stock products.
+
+## Pre-orders
+
+- Customers pay now, or choose **Pay when it is released**: nothing is charged today, and at release they get an email with a link to pay with any of your payment methods
+- Orders wait in a **Pre-ordered** status, separate from orders you can ship now
+- On the release date, or when you click **Release now**, paid orders move to Processing and the customer is told it is on its way
+- Optional: keep pre-orders in their own checkout, so nothing waits for them
+- Works with the block checkout and the classic checkout
+
+## Back in stock
+
+- An "Email me when it is back" form on out-of-stock products and out-of-stock variations
+- One email when it is back, sent in small batches in the background
+- A one-click "remove me" link in every email
+- See who is waiting for what, email them by hand, or download a CSV
+- Spam protection without a captcha
+
+## Questions
+
+**Does "Pay when it is released" need a special gateway?**  
+No. The customer pays through your normal checkout payment page, so any gateway works.
+
+**What if one order has two pre-orders with different dates?**  
+It moves on when the last of them is released.
+
+**Where do I find my licence key?**  
+On your order confirmation, in the order email, and under My account > Licences on leanextensions.com.
+
+**How do I move a licence to another site?**  
+Deactivate it in Lean > Dashboard on the old site (or remove the site from My account), then activate it on the new one.
+
+**What happens when a yearly licence ends?**  
+The plugin keeps working exactly as before. You stop getting updates and support until you renew.
+
+## Pricing
+
+£46 a year, or £115 once with lifetime updates, for one site. 10 and 50 site plans are on the [pricing page](https://leanextensions.com/pricing/). The official WooCommerce Pre-Orders costs £185 a year.
