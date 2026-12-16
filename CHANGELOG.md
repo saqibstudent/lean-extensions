@@ -1,5 +1,9 @@
 # Changelog
 
+## 16 December 2026: two-plugin bundles
+
+- Six bundles with one licence key and 20% off: Subscriptions + Memberships, Bookings + Product Add-Ons, B2B + Invoices, Product Bundles + Store Credit, Vendors + Invoices, Pre-Orders + Checkout Fields
+
 ## 16 December 2026: launch
 
 - Lean Subscriptions 1.2.0

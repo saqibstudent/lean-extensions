@@ -27,6 +27,19 @@ This repository holds the public documentation, changelogs and feature requests 
 
 **[All-in-one suite](https://leanextensions.com/suite/)**: all 12 plugins, plus every plugin we release later, for £299 once with lifetime updates or £125 a year. The same official extensions cost £1,736 a year.
 
+## Bundles: 20% off two that work together
+
+| Bundle | Why together | Lifetime, 1 site | Yearly, 1 site |
+|---|---|---|---|
+| Subscriptions + Memberships | A paid membership that stays active while the subscription is paid, pauses on a failed payment and ends when it is cancelled. | £186 (separately £233) | £74 a year |
+| Bookings + Product Add-Ons | Classes and hire with extras like "extra person" or "equipment", priced on the same booking. | £150 (separately £188) | £60 a year |
+| B2B + Invoices | Quotes customers accept and pay online, with a proper invoice and credit notes for your accountant. | £138 (separately £173) | £55 a year |
+| Product Bundles + Store Credit | Gift sets that keep stock right, with gift cards and cashback that customers spend on them later. | £206 (separately £258) | £82 a year |
+| Vendors + Invoices | Marketplace sellers mark orders shipped with a tracking number, and customers get the Track link by email. | £100 (separately £126) | £40 a year |
+| Pre-Orders + Checkout Fields | Launch products before they arrive and ask for the details you need, like a delivery date, in both checkouts. | £112 (separately £140) | £44 a year |
+
+One licence key covers both plugins. [All bundles](bundles.md) · [Buy on leanextensions.com](https://leanextensions.com/bundles/)
+
 ## Why Lean
 
 - **Fair licences**: 1, 10 or 50 sites. Staging and local sites never count, and a yearly licence keeps working if you don't renew.
