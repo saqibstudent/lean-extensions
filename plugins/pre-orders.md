@@ -57,6 +57,16 @@ Works with Elementor, Bricks and the block editor.
 - See who is waiting for what, email them by hand, or download a CSV
 - Spam protection without a captcha
 
+## Pre-order fee (1.1.0)
+
+Set an optional **Pre-order fee** in the product's Inventory tab. It is added once per product as a "Pre-order fee" line, and shown on the product page.
+
+
+## Email, release date and cancel (1.1.0)
+
+Each pre-order product has a page in Lean > Pre-Orders where you can email everyone who pre-ordered it, change the release date (optionally emailing customers), or cancel all its pre-orders with optional refunds through your payment method. Pay-at-release customers are never charged when you cancel.
+
+
 ## Questions
 
 **Does "Pay when it is released" need a special gateway?**  

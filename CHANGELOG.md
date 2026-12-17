@@ -6,12 +6,12 @@
 
 ## 16 December 2026: launch
 
-- Lean Subscriptions 1.3.0
-- Lean Memberships 1.1.0
-- Lean Bookings 1.1.0
+- Lean Subscriptions 1.4.0
+- Lean Memberships 1.2.0
+- Lean Bookings 1.2.0
 - Lean Pre-Orders 1.1.0
 - Lean Product Add-Ons 1.1.0
-- Lean Product Bundles 1.1.0
+- Lean Product Bundles 1.2.0
 - Lean B2B 1.1.0
 - Lean Store Credit 1.1.0
 - Lean Invoices 1.2.0

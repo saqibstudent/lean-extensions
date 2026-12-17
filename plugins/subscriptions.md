@@ -20,7 +20,7 @@ Turn any product into a monthly or yearly subscription. Stripe handles the sched
 
 ## Requirements
 
-- Version 1.3.0
+- Version 1.4.0
 - WordPress 6.2 or later
 - PHP 7.4 or later
 - WooCommerce 8.0 or later
@@ -69,6 +69,16 @@ Switch **Mode** to **Test**, paste a test secret key (sk_test_…), click **Conn
 ## Subscribe buttons anywhere
 
 Use the shortcode below in page builders and pricing tables, or link straight to checkout with `?lsub_subscribe=123` (add `&billing=year` for yearly). Normal add-to-cart links for subscription products are redirected automatically.
+
+
+## Subscribe and save (1.4.0)
+
+On a subscription product tick **Also sell as a one-off purchase** and set a **Subscription discount %**. The product page offers a one-time purchase through your normal checkout, or a subscription at the discounted price. The discount applies to the monthly and yearly prices, not the sign-up fee. Without the tick, the product stays subscription only.
+
+
+## Invoice renewals with any payment method (1.4.0)
+
+Set **Renewal payments** to **Invoice by email** to use any payment method. The first purchase goes through your WooCommerce checkout; when it is paid, the subscription starts. On each renewal date a pending renewal order is created and the customer gets an email with a pay link. A reminder goes after 3 days and the subscription goes on hold after 7 days if unpaid (both adjustable); paying reactivates it. Customers see Pay now, Cancel and Resume in My Account. The billing day setting works with Stripe renewals only, and invoice subscriptions are for one item.
 
 
 ## Shortcodes

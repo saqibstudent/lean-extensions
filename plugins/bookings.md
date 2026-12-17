@@ -13,6 +13,9 @@ Tick "Bookable" on a product and customers pick a date and time before adding it
 - Person types with their own prices, such as adult and child
 - Resources such as boats, rooms or staff, each with its own places
 - Calendar feed for Google, Apple and Outlook, and a month and week calendar
+- Deposits with the balance requested before the booking
+- Resources shared across products
+- Import busy times from Google, Apple, Outlook or Airbnb calendars
 - Opening hours per weekday, with breaks
 - Minimum notice, booking window and closed dates
 - Availability checked in the basket and again at checkout
@@ -24,7 +27,7 @@ Tick "Bookable" on a product and customers pick a date and time before adding it
 
 ## Requirements
 
-- Version 1.1.0
+- Version 1.2.0
 - WordPress 6.4 or later
 - PHP 7.4 or later
 - WooCommerce 8.0 or later
@@ -66,6 +69,36 @@ Availability is checked when a booking is added, when the basket is shown and ag
 ## Page builders
 
 The calendar appears inside the add-to-cart form automatically, with a fallback for builders that don't use the standard hook. You can also place it with the shortcode below.
+
+
+## Person types (1.1.0)
+
+In the Booking tab add person types such as Adult £20 and Child £10, with a minimum and maximum per booking. Customers choose how many of each; each person uses one place and the price is the total.
+
+
+## Resources (1.1.0)
+
+Add resources such as "Kayak A" or "Sam (instructor)", each with its own places, and rename the label customers see. Customers pick one or "Any available"; availability is counted per resource and the resource shows on the order and in emails. Resources belong to one product.
+
+
+## Calendar feed and calendar view (1.1.0)
+
+Lean > Bookings > Calendar feed gives a private link for all bookings or one product. Add it to Google Calendar, Apple Calendar or Outlook as a subscribed calendar (one way; calendar apps refresh it every few hours). Customers get an Add to calendar link on their order. The Calendar tab shows bookings by month or week.
+
+
+## Deposits (1.2.0)
+
+In the Booking tab tick **Take a deposit** and choose a percentage or a fixed amount. Customers pay the deposit at checkout; the basket shows what is due later. When the booking is a set number of days away (7 by default, in Lean > Bookings > Settings) the customer is emailed a balance order with a pay link for any payment method, with a reminder closer to the date. You can also send the request or mark the balance paid from the bookings list. Bookings made closer than the balance-due days are paid in full.
+
+
+## Shared resources (1.2.0)
+
+Add resources used by several products in Lean > Bookings > Resources, then tick them on each product's Booking tab. A booking of a shared resource on one product blocks it on every product that uses it.
+
+
+## Calendar import (1.2.0)
+
+Paste calendar addresses (for example Google Calendar's secret address in iCal format, Apple, Outlook, Airbnb or Booking.com) on a product or a shared resource. Busy times are imported every hour, or straight away with Sync now, and block those times. With the outgoing calendar feed this keeps both calendars in step. Imported times are never sent back out, and the last good copy is kept if a calendar can't be reached.
 
 
 ## Shortcodes

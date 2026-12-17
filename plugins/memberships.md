@@ -15,6 +15,7 @@ Create a plan, choose what joins people to it, and decide what members get. Memb
 - Drip content: release posts a number of days after joining
 - Member shipping at no charge, with an optional minimum basket
 - Import and export members as CSV
+- Teams: sell seats, owners invite and manage members
 - Hide members-only products from the shop
 - Member prices: a percentage off everything or chosen categories
 - Partial content with a shortcode in any editor or builder
@@ -24,7 +25,7 @@ Create a plan, choose what joins people to it, and decide what members get. Memb
 
 ## Requirements
 
-- Version 1.1.0
+- Version 1.2.0
 - WordPress 6.4 or later
 - PHP 7.4 or later
 - WooCommerce 8.0 or later
@@ -62,6 +63,28 @@ Refunded or cancelled orders end the membership. Memberships with an end date ex
 ## Managing members
 
 Lean > Memberships lists every member with filters by plan and status. Pause, cancel or reactivate with one click. Customers see their memberships, status, end date and perks under **My Account > Memberships**.
+
+
+## Drip content (1.1.0)
+
+Set **Release content after (days)** on a plan, or override it on a single post in the Members only box ("Available N days after joining"). Until then members see the excerpt and the date it opens; products can't be bought before that date. If someone has several memberships, the earliest date wins.
+
+
+## Member shipping (1.1.0)
+
+Tick **Members get shipping at no charge** on a plan, with an optional minimum basket. Every shipping rate costs nothing for active members, in the block and the classic checkout; rate names stay the same.
+
+
+## Import and export members (1.1.0)
+
+In Lean > Memberships > Members, **Export CSV** downloads the current list. **Import** takes a CSV with email, plan (title or ID) and ends (YYYY-MM-DD or empty), and adds memberships for existing customers only; every skipped row is listed with the reason.
+
+
+## Teams (1.2.0)
+
+On a product that sells a plan, open the **Team seats** tab and tick **Sells team seats**: a fixed number of seats per item, or a number the customer chooses. When the order is paid the buyer becomes the team owner (and takes a seat, unless you turn that off).
+
+In My Account > Team the owner sees seats used, invites people by email (single-use links that expire after 14 days), removes members, renames the team and buys more seats. Members see their team and can leave. Team access follows the owner's order or subscription: a refund or cancellation ends it, a failed subscription payment pauses it. Lean > Memberships > Teams lists every team, and you can change seats, end dates and members there.
 
 
 ## Shortcodes

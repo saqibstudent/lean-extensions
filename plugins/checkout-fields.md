@@ -51,6 +51,16 @@ Each field is added to the block checkout with WooCommerce's own fields API, and
 - Order emails to you and the customer
 - The thank-you page and My Account > Orders
 
+## Standard fields (1.1.0)
+
+Rename, reorder, make required, optional or hidden the standard billing and shipping fields, in the block and the classic checkout. Email is always required, and country, state and postcode always follow each country's rules, because tax and shipping depend on them. In the block checkout, placeholders and the email field can't be changed.
+
+
+## Show a field only when it matters (1.1.0)
+
+Under **Show only when** on a custom field, choose shipping methods, product categories, or both. The field is shown, required and saved only when they match, in both checkouts.
+
+
 ## Questions
 
 **What happens to answers if I delete a field?**  

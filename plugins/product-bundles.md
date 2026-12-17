@@ -12,6 +12,7 @@ Pick the products in a bundle, how many of each, and a fixed price or a percenta
 
 - Customers choose quantities within a range, or pick and mix a set number of items
 - Variable products inside bundles, with the customer choosing the option
+- Assembled products: one line, stock taken from the components
 - Stock goes down on the real products
 - Shipping uses the real products
 - Contents follow the bundle in the cart
@@ -22,7 +23,7 @@ Pick the products in a bundle, how many of each, and a fixed price or a percenta
 
 ## Requirements
 
-- Version 1.1.0
+- Version 1.2.0
 - WordPress 6.4 or later
 - PHP 7.4 or later
 - WooCommerce 8.0 or later
@@ -52,6 +53,21 @@ Contents follow the bundle: change the bundle quantity and the contents change w
 ## Managing bundles
 
 **Lean > Bundles** lists every bundle with its contents, pricing, price and stock. The Lean dashboard warns you when a published bundle can't be bought because an item is out of stock.
+
+
+## Quantities and pick and mix (1.1.0)
+
+Give a bundle item a Min and Max and customers choose how many, within the range. Set **Least items in total** and **Most items in total** for a pick-and-mix box such as "choose any 6"; the page counts as they choose. Existing bundles keep their fixed quantities.
+
+
+## Variable products in bundles (1.1.0)
+
+Add a variable product to a bundle and customers choose the option, such as the size, on the bundle page. The choice is checked on the server and stock goes down on that exact variation.
+
+
+## Assembled products (1.2.0)
+
+Tick **Sell as one assembled product** in the Bundle tab. The bundle goes into the basket and order as one line listing what it contains; stock comes off each component when the order reduces stock, and goes back on cancellation or a restocked refund. The bundle shows how many can be assembled from component stock, and ships with its own weight and size, or the total weight of the components. Lean > Bundles warns when a component limits how many you can assemble.
 
 
 ## Questions
