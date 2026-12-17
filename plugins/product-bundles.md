@@ -10,6 +10,8 @@ Pick the products in a bundle, how many of each, and a fixed price or a percenta
 
 ## Features
 
+- Customers choose quantities within a range, or pick and mix a set number of items
+- Variable products inside bundles, with the customer choosing the option
 - Stock goes down on the real products
 - Shipping uses the real products
 - Contents follow the bundle in the cart
@@ -20,7 +22,7 @@ Pick the products in a bundle, how many of each, and a fixed price or a percenta
 
 ## Requirements
 
-- Version 1.0.0
+- Version 1.1.0
 - WordPress 6.4 or later
 - PHP 7.4 or later
 - WooCommerce 8.0 or later

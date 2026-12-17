@@ -11,6 +11,8 @@ Take pre-orders with a release date, paid now or paid at release. When something
 ## Features
 
 - Pay-at-release works with any payment method
+- Optional pre-order fee per product
+- Email everyone who pre-ordered, change the release date or cancel all at once
 - Keep pre-orders in their own checkout if you prefer
 - Customers can cancel only unpaid pre-orders
 - Orders with two pre-orders wait for the later one
@@ -20,7 +22,7 @@ Take pre-orders with a release date, paid now or paid at release. When something
 
 ## Requirements
 
-- Version 1.0.0
+- Version 1.1.0
 - WordPress 6.4 or later
 - PHP 7.4 or later
 - WooCommerce 8.0 or later

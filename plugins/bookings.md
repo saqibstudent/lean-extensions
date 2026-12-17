@@ -10,6 +10,9 @@ Tick "Bookable" on a product and customers pick a date and time before adding it
 
 ## Features
 
+- Person types with their own prices, such as adult and child
+- Resources such as boats, rooms or staff, each with its own places
+- Calendar feed for Google, Apple and Outlook, and a month and week calendar
 - Opening hours per weekday, with breaks
 - Minimum notice, booking window and closed dates
 - Availability checked in the basket and again at checkout
@@ -21,7 +24,7 @@ Tick "Bookable" on a product and customers pick a date and time before adding it
 
 ## Requirements
 
-- Version 1.0.0
+- Version 1.1.0
 - WordPress 6.4 or later
 - PHP 7.4 or later
 - WooCommerce 8.0 or later

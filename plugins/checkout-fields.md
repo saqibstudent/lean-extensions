@@ -11,6 +11,8 @@ Add a gift message, a delivery date, a PO number or "How did you hear about us?"
 ## Features
 
 - Uses WooCommerce's own fields API for the block checkout
+- Rename, reorder, require or hide the standard fields
+- Show a field only for chosen shipping methods or categories
 - Required dropdowns never pre-select an answer
 - Answers on the order screen, thank-you page and My Account
 - Answers in order emails
@@ -19,7 +21,7 @@ Add a gift message, a delivery date, a PO number or "How did you hear about us?"
 
 ## Requirements
 
-- Version 1.0.0
+- Version 1.1.0
 - WordPress 6.4 or later
 - PHP 7.4 or later
 - WooCommerce 8.9 or later
