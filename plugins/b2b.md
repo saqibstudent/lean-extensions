@@ -76,8 +76,8 @@ On your order confirmation, in the order email, and under My account > Licences 
 **How do I move a licence to another site?**  
 Deactivate it in Lean > Dashboard on the old site (or remove the site from My account), then activate it on the new one.
 
-**What happens when a yearly licence ends?**  
-The plugin keeps working exactly as before. You stop getting updates and support until you renew.
+**What happens if I cancel a yearly plan?**  
+Yearly plans renew automatically. If you cancel, your licence runs to the end of the year you paid for, and after that the plugin keeps working exactly as before; you just stop getting updates and support.
 
 ## Pricing
 

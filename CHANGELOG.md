@@ -14,7 +14,7 @@
 - Lean Product Bundles 1.0.0
 - Lean B2B 1.1.0
 - Lean Store Credit 1.1.0
-- Lean Invoices 1.1.0
+- Lean Invoices 1.2.0
 - Lean Bulk Prices 1.0.0
 - Lean Checkout Fields 1.0.0
 - Lean Vendors 1.0.0

@@ -1,6 +1,6 @@
 ![Lean Extensions](assets/banner.png)
 
-# Lean Extensions: WooCommerce plugins for a quarter of the price
+# Lean Extensions: specialist, value-focused WooCommerce extensions
 
 **[leanextensions.com](https://leanextensions.com/)** · [Documentation](https://leanextensions.com/docs/) · [Pricing](https://leanextensions.com/pricing/) · [Compare with the official extensions](https://leanextensions.com/compare/)
 
