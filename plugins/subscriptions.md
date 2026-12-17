@@ -11,7 +11,7 @@ Turn any product into a monthly or yearly subscription. Stripe handles the sched
 ## Features
 
 - A renewal order in WooCommerce for every payment
-- Customers cancel, resume and update their card in My Account
+- Customers switch monthly/yearly, cancel, resume and update their card in My Account
 - Subscriptions list with status filters and "cancel now"
 - Subscribe buttons anywhere with a shortcode or a link
 - Developer hooks for every lifecycle event
@@ -20,7 +20,7 @@ Turn any product into a monthly or yearly subscription. Stripe handles the sched
 
 ## Requirements
 
-- Version 1.2.0
+- Version 1.3.0
 - WordPress 6.2 or later
 - PHP 7.4 or later
 - WooCommerce 8.0 or later
@@ -39,7 +39,7 @@ Works with Elementor, Bricks and the block editor (shortcode and links).
 2. Go to **Lean > Subscriptions**. If no key was found, paste your Stripe secret key.
 3. Click **Connect webhook**, so renewals, failed payments and cancellations sync on their own.
 4. Edit a simple product, open the **General** tab and tick **Subscription**. The regular price is the monthly price.
-5. Optional: add a **Yearly price**, a **Minimum term** or a trial period.
+5. Optional: add a **Yearly price**, a **Minimum term**, a trial period, a **Sign-up fee** charged with the first payment, or **Bill on day of month** for monthly plans. Customers can switch between monthly and yearly in My Account, with proration.
 6. In the Stripe Dashboard open **Settings > Billing > Customer portal** and press Save once, so customers can update their card.
 
 ## How billing works

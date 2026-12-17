@@ -45,7 +45,7 @@ One licence key covers both plugins. [All bundles](bundles.md) · [Buy on leanex
 - **Fair licences**: 1, 10 or 50 sites. Staging and local sites never count, and a yearly licence keeps working if you don't renew.
 - **Lifetime option**: pay once for lifetime updates and a year of support.
 - **Support within 24 hours** from the developers who wrote the code: support@leanextensions.com
-- **7-day refund**, no questions asked.
+- **14-day refund**, no questions asked.
 
 ## Installing
 

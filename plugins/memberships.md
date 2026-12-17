@@ -12,6 +12,9 @@ Create a plan, choose what joins people to it, and decide what members get. Memb
 
 - Members-only posts, pages, products and whole categories
 - Non-members see an excerpt and a Join button
+- Drip content: release posts a number of days after joining
+- Member shipping at no charge, with an optional minimum basket
+- Import and export members as CSV
 - Hide members-only products from the shop
 - Member prices: a percentage off everything or chosen categories
 - Partial content with a shortcode in any editor or builder
@@ -21,7 +24,7 @@ Create a plan, choose what joins people to it, and decide what members get. Memb
 
 ## Requirements
 
-- Version 1.0.0
+- Version 1.1.0
 - WordPress 6.4 or later
 - PHP 7.4 or later
 - WooCommerce 8.0 or later
