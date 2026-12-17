@@ -20,7 +20,7 @@ Turn any product into a monthly or yearly subscription. Stripe handles the sched
 
 ## Requirements
 
-- Version 1.4.0
+- Version 1.4.1
 - WordPress 6.2 or later
 - PHP 7.4 or later
 - WooCommerce 8.0 or later

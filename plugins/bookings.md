@@ -27,7 +27,7 @@ Tick "Bookable" on a product and customers pick a date and time before adding it
 
 ## Requirements
 
-- Version 1.2.0
+- Version 1.2.1
 - WordPress 6.4 or later
 - PHP 7.4 or later
 - WooCommerce 8.0 or later
@@ -98,7 +98,7 @@ Add resources used by several products in Lean > Bookings > Resources, then tick
 
 ## Calendar import (1.2.0)
 
-Paste calendar addresses (for example Google Calendar's secret address in iCal format, Apple, Outlook, Airbnb or Booking.com) on a product or a shared resource. Busy times are imported every hour, or straight away with Sync now, and block those times. With the outgoing calendar feed this keeps both calendars in step. Imported times are never sent back out, and the last good copy is kept if a calendar can't be reached.
+Paste calendar addresses (for example Google Calendar's secret address in iCal format, Apple, Outlook, Airbnb or Booking.com) on a product or a shared resource. Busy times are imported every hour, or straight away with Sync now, and block those times. With the outgoing calendar feed this keeps both calendars in step. Imported times are never sent back out, and the last good copy is kept if a calendar can't be reached. Events marked as free (show as available) don't block. Public holiday calendars mark every day that way, so add holidays to **Closed dates** instead; the sync table tells you how many events were free.
 
 
 ## Shortcodes
