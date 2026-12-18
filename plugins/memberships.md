@@ -25,7 +25,7 @@ Create a plan, choose what joins people to it, and decide what members get. Memb
 
 ## Requirements
 
-- Version 1.2.1
+- Version 1.3.0
 - WordPress 6.4 or later
 - PHP 7.4 or later
 - WooCommerce 8.0 or later
@@ -48,7 +48,7 @@ Works with Elementor, Bricks and the block editor (shortcode).
 ## How people join
 
 - **Buy a product**: for example "Gold membership – 1 year". Buying again adds more time.
-- **Subscribe** with Lean Subscriptions: active while the subscription is active, paused if a payment fails, ended when it ends.
+- **Subscribe** with Lean Subscriptions: active while the subscription is active, paused if a payment fails, ended when it ends. Each plan chooses what happens while a customer has paused their subscription (see below).
 - **By hand** from Lean > Memberships.
 Refunded or cancelled orders end the membership. Memberships with an end date expire automatically.
 
@@ -85,6 +85,11 @@ In Lean > Memberships > Members, **Export CSV** downloads the current list. **Im
 On a product that sells a plan, open the **Team seats** tab and tick **Sells team seats**: a fixed number of seats per item, or a number the customer chooses. When the order is paid the buyer becomes the team owner (and takes a seat, unless you turn that off).
 
 In My Account > Team the owner sees seats used, invites people by email (single-use links that expire after 14 days), removes members, renames the team and buys more seats. Members see their team and can leave. Team access follows the owner's order or subscription: a refund or cancellation ends it, a failed subscription payment pauses it. Lean > Memberships > Teams lists every team, and you can change seats, end dates and members there.
+
+
+## Paused subscriptions (1.3.0)
+
+Needs Lean Subscriptions 1.5.0 or later. Edit a plan and choose **While the subscription is paused**: **Keep access** (the default, as before) leaves the membership active during the pause; **Pause access** pauses it, or every membership in a team bought by subscription, and brings it back as soon as the subscription is active again. Skipping a single payment never changes access.
 
 
 ## Shortcodes

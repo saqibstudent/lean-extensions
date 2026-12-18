@@ -12,6 +12,9 @@ Take pre-orders with a release date, paid now or paid at release. When something
 
 - Pay-at-release works with any payment method
 - Deposits: part now, the balance by pay link at release
+- Customers switch between deposit and full payment in the basket
+- Optional maximum pre-orders, with "Only X places left"
+- Optional countdown to the release
 - Optional pre-order fee per product
 - Email everyone who pre-ordered, change the release date or cancel all at once
 - Keep pre-orders in their own checkout if you prefer
@@ -23,7 +26,7 @@ Take pre-orders with a release date, paid now or paid at release. When something
 
 ## Requirements
 
-- Version 1.2.0
+- Version 1.3.0
 - WordPress 6.4 or later
 - PHP 7.4 or later
 - WooCommerce 8.0 or later
@@ -38,7 +41,7 @@ Works with Elementor, Bricks and the block editor.
 ## Setting up
 
 1. Edit a product, open the **Inventory** tab and tick **Pre-order**.
-2. Set a **Release date**, or leave it empty to release by hand.
+2. Set a **Release date** and an optional **Release time** (your shop's time zone), or leave the date empty to release by hand. Optionally set **Maximum pre-orders**.
 3. Optional: edit the "Pre-order now" button and the "Available from {date}" message in **Lean > Pre-Orders**.
 4. Back in stock emails work straight away on out-of-stock products.
 
@@ -59,7 +62,8 @@ Take part of the price now and the rest at release. Set a shop default under **L
 
 - An "Email me when it is back" form on out-of-stock products and out-of-stock variations
 - One email when it is back, sent in small batches in the background
-- A one-click "remove me" link in every email
+- A one-click "remove me" link in every email, and a **My alerts** page in My Account
+- Optional double opt-in: people confirm by email before they are on the list
 - See who is waiting for what, email them by hand, or download a CSV
 - Spam protection without a captcha
 
@@ -73,6 +77,32 @@ Set an optional **Pre-order fee** in the product's Inventory tab. It is added on
 Each pre-order product has a page in Lean > Pre-Orders where you can email everyone who pre-ordered it, change the release date (optionally emailing customers), or cancel all its pre-orders with optional refunds through your payment method. Pay-at-release customers are never charged when you cancel.
 
 
+## Pre-order limits (1.3.0)
+
+Set **Maximum pre-orders** in the product's Inventory tab, or **Maximum pre-orders for this option** on a variation. Leave it empty for no limit. When it is reached the product shows "Pre-orders full" and can't be added. Under **Lean > Pre-Orders > Settings**, **Places left** shows "Only 3 pre-order places left", and **When full** shows the sign-up form and emails people when places open up or the product is released.
+
+
+## Release time and countdown (1.3.0)
+
+Add a **Release time** next to the release date (your shop's time zone, Settings > General); with no time, release happens at the start of the day. Releases run through WooCommerce's scheduled actions, usually within a minute. Tick **Countdown** in Settings to show the time left on the product page; it is printed by the server so nothing jumps, and drops the seconds for visitors who prefer reduced motion.
+
+
+## Deposits and paying at release (1.3.0)
+
+**Change in the basket** (on by default) lets customers switch between "Pay deposit" and "Pay in full" in the classic and block basket, for products where they choose. Fixed coupons on deposit pre-orders are now shared between today and the balance in proportion, so their full value is given. "Pay when it is released" emails are tried again every hour if they can't be sent, and an optional **Pay-at-release reminder** (off by default) follows if the order is still unpaid.
+
+
+## Back in stock (1.3.0)
+
+New options under **Lean > Pre-Orders > Settings**: **Double opt-in** emails a confirm link first; **On backorder** also emails people when a product goes on backorder (otherwise only when it is in stock); **Place the form** adds the form automatically in classic themes, block themes and the Elementor and Bricks add-to-cart elements. To place it yourself, use `[lean_back_in_stock]` (or `[lean_back_in_stock product="123"]`) or the **Back in stock form** block, and untick Place the form. Customers see and remove their alerts under **My alerts** in My Account.
+
+
+## Shortcodes
+
+| Shortcode | What it does |
+|---|---|
+| `[lean_back_in_stock]` | The back in stock form for the current product (add product="123" to use it anywhere) |
+
 ## Questions
 
 **Does "Pay when it is released" need a special gateway?**  
@@ -80,6 +110,9 @@ No. The customer pays through your normal checkout payment page, so any gateway 
 
 **What if one order has two pre-orders with different dates?**  
 It moves on when the last of them is released.
+
+**How does the pre-order limit count?**  
+Units on pre-order orders that are Pending payment, Pre-ordered or On hold count until release; cancelled, failed and refunded orders give their places back. The limit is checked in the basket and again at checkout, but two checkouts in the very same second are not locked against each other, so in rare cases a limit can be passed by one. A Pending payment order holds its place until it is paid, cancelled or deleted.
 
 **Where do I find my licence key?**  
 On your order confirmation, in the order email, and under My account > Licences on leanextensions.com.

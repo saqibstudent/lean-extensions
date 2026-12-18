@@ -20,10 +20,12 @@ Pick the products in a bundle, how many of each, and a fixed price or a percenta
 - Bundles list with contents, price and stock
 - Dashboard warning when a bundle can't be bought
 - Add-on fields priced on the bundle line
+- Bulk discounts on bundles: up to three tiers
+- Frequently bought together, with an optional discount
 
 ## Requirements
 
-- Version 1.2.0
+- Version 1.3.0
 - WordPress 6.4 or later
 - PHP 7.4 or later
 - WooCommerce 8.0 or later
@@ -69,6 +71,22 @@ Add a variable product to a bundle and customers choose the option, such as the 
 
 Tick **Sell as one assembled product** in the Bundle tab. The bundle goes into the basket and order as one line listing what it contains; stock comes off each component when the order reduces stock, and goes back on cancellation or a restocked refund. The bundle shows how many can be assembled from component stock, and ships with its own weight and size, or the total weight of the components. Lean > Bundles warns when a component limits how many you can assemble.
 
+
+## Bulk discounts on bundles (1.3.0)
+
+In the Bundle tab, under **Bulk discount**, add up to three tiers, for example "2 or more: 10% off" and "5 or more: 15% off" (up to 90%). The tier is worked out from how many of that bundle are in the basket (different options of the same bundle count together), shown on the bundle page and noted on the basket line and order. The bundle price is worked out first, then the bulk discount, then any add-on options.
+
+
+## Frequently bought together (1.3.0)
+
+On any product, open the **Linked Products** tab and choose up to six products under **Frequently bought together**, with an optional percentage off. The product page shows a box with this product and the suggestions, all ticked; customers untick what they don't want and add the rest in one go. The discount only applies while the main product is in the basket, and only to as many of each suggestion as there are of the main product. Simple products and set variations can be suggested. Place the box anywhere with `[lean_frequently_bought_together]`. Both features work in the classic and block basket and checkout.
+
+
+## Shortcodes
+
+| Shortcode | What it does |
+|---|---|
+| `[lean_frequently_bought_together]` | The frequently bought together box for the current product (add product="123" to use it anywhere) |
 
 ## Questions
 

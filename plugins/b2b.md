@@ -20,7 +20,7 @@ Wholesale prices and a wholesale role, trade account applications you approve, q
 
 ## Requirements
 
-- Version 1.2.0
+- Version 1.3.0
 - WordPress 6.4 or later
 - PHP 7.4 or later
 - WooCommerce 8.0 or later
@@ -48,6 +48,11 @@ The quantity box on product pages, the cart and the block cart follows the rules
 ## Wholesale
 
 Wholesale customers see "Wholesale" prices, tiers apply on top, and you can set a separate minimum order value for them. Trade-only mode hides prices and buying from visitors who aren't logged in.
+
+
+## Trade groups and customer prices
+
+Add groups such as Trade and Distributor under **Lean > B2B and Quotes**, each with a store-wide discount, a minimum order and prices on each product or variation. Choose a customer’s group when you approve them, or on their user profile. To give one customer their own price, use **Trade pricing** on their user profile or **Customer prices** on the product: a fixed price or a percentage off one product, one variation or everything. The price used is the customer price, then the group price, then the wholesale price, then the normal price, with quantity tiers on top. Tiers and quantity rules can also be set on a product category, and products without their own rules use the category’s.
 
 
 ## Trade accounts

@@ -13,10 +13,10 @@ Invoices, proformas, packing slips and credit notes with numbering that never re
 - Numbering from one atomic counter: no duplicates
 - Prefixes with year and month, yearly reset
 - Continue the numbers of your old invoice plugin
-- VAT number field checked with VIES
+- EU VAT numbers checked with VIES; UK numbers checked too
 - EU reverse charge with the legal note
-- E-invoices: UBL, CII and Factur-X/ZUGFeRD (EN 16931)
-- CSV and one-PDF exports for any period
+- E-invoices: Peppol-ready UBL, XRechnung, CII and Factur-X/ZUGFeRD
+- CSV, one-PDF and e-invoice ZIP exports for any period
 - Automatic weekly or monthly email to your accountant
 - Customers download from My Account
 - Print many documents at once from the orders list
@@ -24,7 +24,7 @@ Invoices, proformas, packing slips and credit notes with numbering that never re
 
 ## Requirements
 
-- Version 1.3.0
+- Version 1.4.0
 - WordPress 6.4 or later
 - PHP 7.4 or later
 - WooCommerce 8.0 or later
@@ -42,7 +42,7 @@ Works with Works with any theme or builder.
 2. Under **Design**, pick a layout, your colours, font and logo size, and click **Preview invoice with these settings** to check it before you save.
 3. Choose when invoices are created (paid or completed) and which customer emails get the PDF attached.
 4. Set the number format: prefix and suffix with {Y}, {y} and {m}, padding, a yearly reset, and the next number if you are moving from another invoice plugin.
-5. Optional: turn on the VAT number field, VIES checks and reverse charge, and the accountant email.
+5. Optional: turn on the VAT number field, number checks and reverse charge under **Customers and VAT**, the e-invoice format under **E-invoices**, and the accountant email under **Accountant**.
 
 ## Documents
 
@@ -55,7 +55,7 @@ Numbers come from one atomic database counter, so two orders paid at the same mo
 
 ## For you and your accountant
 
-The Invoices list has period filters and net, VAT and total figures. Download a CSV, or every document of a period as one PDF, or send them automatically to your accountant each week or month. E-invoices: choose UBL, CII or Factur-X/ZUGFeRD under **Lean > Invoices > E-invoices**. All three follow the EN 16931 data model and cover invoices and credit notes. Factur-X puts the CII XML inside the PDF invoice, so customers get one file that people and accounting software can both read. The XML can be downloaded from the order screen and My Account, or attached to the invoice email. Set your VAT number first: the dashboard warns you if it is missing. Not included: Peppol network sending and XRechnung.
+The Invoices list has period filters and net, VAT and total figures. Download a CSV, or every document of a period as one PDF, or send them automatically to your accountant each week or month. E-invoices: choose UBL, XRechnung, CII or Factur-X/ZUGFeRD under **Lean > Invoices > E-invoices**. All follow the EN 16931 data model and cover invoices and credit notes. Factur-X puts the CII XML inside the PDF invoice, so customers get one file that people and accounting software can both read. The XML can be downloaded from the order screen and My Account, or attached to the invoice email. Set your VAT number first: the dashboard warns you if it is missing. Not included: sending over the Peppol network (see Peppol below).
 
 
 ## Shipment tracking
@@ -73,7 +73,29 @@ Set a main colour, an accent colour for the title, total and headings, and a tex
 
 ## Fonts and languages
 
-Choose DejaVu Sans, Helvetica, Times or Courier. DejaVu Sans prints accents, Greek, Cyrillic and other scripts; the other three cover Western European languages. Developers can copy the template to their theme or add CSS with the `linv_css` filter.
+Choose DejaVu Sans, Helvetica, Times or Courier, or upload your own TrueType font (.ttf) under **Design**. DejaVu Sans prints accents, Greek, Cyrillic and other scripts; Helvetica, Times and Courier cover Western European languages. Developers can copy the template to their theme or add CSS with the `linv_css` filter.
+
+
+## Peppol and XRechnung (1.4.0)
+
+Under **E-invoices**, choose **Your Peppol ID scheme** and enter **Your Peppol ID** (your access point or e-invoicing provider gives you this); without one, your VAT number is used with its country scheme, for example 9932:GB123456789. Tick **Buyer Peppol ID** and **Buyer reference** to add optional fields at checkout (classic and block); staff can add or correct both on the order screen. UBL files then carry both electronic addresses and the buyer reference Peppol requires. Choose **XRechnung** for German public bodies: the buyer reference holds their Leitweg-ID, and XRechnung needs a contact name, phone and email in your business details.
+
+Sample UBL and XRechnung files made with test data passed the official Peppol BIS 3 and XRechnung rule sets. Check your own with a validator before you go live, using a test order with made-up details. Lean Invoices makes the files; sending them over the Peppol network needs an access point from an e-invoicing provider.
+
+
+## E-invoices for your accountant (1.4.0)
+
+Under **Accountant**, tick **E-invoices** to attach a ZIP of the XML files to the weekly or monthly email, in the format chosen under E-invoices (CII for Factur-X). The Invoices list also has **Download e-invoices (ZIP)** for any period.
+
+
+## UK VAT numbers (1.4.0)
+
+UK numbers entered at checkout are always checked for the right format and check digits. To have HMRC confirm them too, register an application on the HMRC Developer Hub, subscribe it to the "Check a UK VAT number" API, and enter its client ID and secret under **UK VAT numbers (HMRC)**. Reverse charge still applies to EU numbers only.
+
+
+## Fonts and logos (1.4.0)
+
+Upload your own TrueType font under Design; it is embedded, so it is used in every PDF. A CMYK JPEG logo is converted to RGB for Factur-X files.
 
 
 ## Questions
@@ -85,7 +107,7 @@ No. Invoices are only created for new orders, or when you click Create on an old
 They are made when needed and not kept on the server. Email attachments are removed once the email has gone.
 
 **Which external services does it use?**  
-Only the EU VIES service, and only when "Check numbers" is on and a customer enters an EU VAT number.
+The EU VIES service, only when "Check numbers" is on and a customer enters an EU VAT number. HMRC's "Check a UK VAT number" API, only if you add your own HMRC application credentials and a customer enters a UK VAT number.
 
 **Where do I find my licence key?**  
 On your order confirmation, in the order email, and under My account > Licences on leanextensions.com.

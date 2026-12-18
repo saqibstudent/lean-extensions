@@ -19,10 +19,13 @@ Four extensions shops usually buy separately. Every change of credit is written 
 - Cashback taken back if an order is refunded
 - Points taken back on refunds, in proportion
 - Gift cards can't buy more gift cards
+- Optional: cards and credit pay after VAT, delivery included
+- Import gift cards from a CSV, with a preview
+- Resend a gift card email
 
 ## Requirements
 
-- Version 1.2.0
+- Version 1.3.0
 - WordPress 6.4 or later
 - PHP 7.4 or later
 - WooCommerce 8.0 or later
@@ -66,6 +69,18 @@ Each gift card email carries a PDF of the card: your logo and colours, the amoun
 - Gift product: a product added at no cost while the coupon is applied
 - **New customers only** and coupons for chosen roles
 - Bulk codes: up to 1,000 single-use codes with a CSV
+
+## Gift cards and store credit as payment (1.3.0)
+
+Under **Lean > Store Credit > Settings**, tick **Apply gift cards and store credit as payment, after VAT and delivery**. It is on for new installs and off for shops that upgrade, until you turn it on. Cards and credit then pay towards the order total after VAT, the way money does: they can pay for delivery, VAT stays on the full price (HMRC treats a gift card that can be spent on different things as a multi-purpose voucher; see VAT Notice 700/7, section 9), and no payment method is needed if they cover the whole order. Customers type the code in the coupon box, and a "Gift card" row with a Remove link appears above the total, in both checkouts. Emails, My Account and invoices show "Paid with gift card". The balance is taken when the order is placed, under a lock, so one card can never pay for two orders. With the setting off, cards work as before, like a fixed basket coupon.
+
+Refunds: cancelling, failing or fully refunding the order gives everything back. For a partial refund, use "Give back to the gift card or store credit" in the Store credit box on the order screen.
+
+
+## Import, resend and PDF options (1.3.0)
+
+Import existing cards under **Lean > Store Credit > Import cards**: a CSV with code, balance and optionally expiry, recipient email, original value and a note. You see a preview with any problems first, nothing is saved until you confirm, and existing codes are never changed. Each card's screen has **Resend gift card email**, to the same or a corrected address. In the PDF settings, choose whether a card downloaded after part of it was spent shows the original value, the balance left, or both; logos can now be SVG or WebP as well as PNG, JPG or GIF.
+
 
 ## Shortcodes
 

@@ -12,7 +12,7 @@ Add a gift message, a delivery date, a PO number or "How did you hear about us?"
 
 - Uses WooCommerce's own fields API for the block checkout
 - Rename, reorder, require or hide the standard fields
-- Show a field only for chosen shipping methods or categories
+- Show a field only for chosen shipping methods, products, categories, basket totals, countries or roles
 - Required dropdowns never pre-select an answer
 - Answers on the order screen, thank-you page and My Account
 - Answers in order emails
@@ -21,7 +21,7 @@ Add a gift message, a delivery date, a PO number or "How did you hear about us?"
 
 ## Requirements
 
-- Version 1.1.0
+- Version 1.2.0
 - WordPress 6.4 or later
 - PHP 7.4 or later
 - WooCommerce 8.9 or later
@@ -36,7 +36,7 @@ Works with Block and classic checkout, any builder.
 ## Setting up
 
 1. Go to **Lean > Checkout Fields** and add a field.
-2. Choose the type (short text, long text, dropdown, tick box or date) and where it goes: contact details, billing or shipping address, or order notes.
+2. Choose the type (short text, long text, dropdown, radio buttons, tick box, date or file upload) and where it goes: contact details, billing or shipping address, or order notes.
 3. Mark it required or optional, add a placeholder and help text, and reorder with the arrows.
 4. Optional: hide or make optional the company name, address line 2 and phone number.
 
@@ -61,6 +61,16 @@ Rename, reorder, make required, optional or hidden the standard billing and ship
 Under **Show only when** on a custom field, choose shipping methods, product categories, or both. The field is shown, required and saved only when they match, in both checkouts.
 
 
+## Radio buttons and file uploads (1.2.0)
+
+Radio buttons work in both checkouts; the block checkout shows them as a dropdown with the same choices. File upload fields work in the classic checkout only: choose the allowed types (images, PDF, office documents, text, CSV, zip) and a size limit up to 20 MB. The file is uploaded when the customer picks it, checked by its content, and stored privately under a random name; only shop staff can download it from the order screen. Files picked but never ordered are cleared after two days.
+
+
+## More conditions (1.2.0)
+
+Under **Show only when** you can also choose products, a basket total above or below an amount, billing countries and customer roles (or guests only). With several set, all must match. In the block checkout WooCommerce's own rules show and hide the field as the basket, shipping method or country change; customer roles are checked when the checkout loads.
+
+
 ## Questions
 
 **What happens to answers if I delete a field?**  
@@ -68,6 +78,12 @@ Answers already saved on orders stay on those orders.
 
 **Does a long text field work in the block checkout?**  
 The block checkout has no multi-line box, so it shows as a single line there.
+
+**What does the block checkout support?**  
+Radio buttons show as a dropdown with the same choices, and file uploads appear in the classic checkout only, because WooCommerce's block checkout has no file field yet. Help text shows under fields in both checkouts.
+
+**My WooCommerce has no date field in the block checkout. What happens?**  
+The date field shows as a text box asking for a date as YYYY-MM-DD, the date is checked when the order is placed, and a notice in the admin explains this. Updating WooCommerce brings the date picker back.
 
 **Where do I find my licence key?**  
 On your order confirmation, in the order email, and under My account > Licences on leanextensions.com.

@@ -12,7 +12,7 @@ Sellers apply, add products and ship orders from their own dashboard in My Accou
 
 - Application form on any page
 - Approve, decline, pause and reactivate vendors
-- New vendor products can wait for review
+- New products can wait for review: approve, or send back with a note
 - Store pages at /vendor/store-name/
 - "Sold by" on products, in the shop and in the cart
 - Orders complete when every vendor has shipped
@@ -20,7 +20,7 @@ Sellers apply, add products and ship orders from their own dashboard in My Accou
 
 ## Requirements
 
-- Version 1.0.0
+- Version 1.1.0
 - WordPress 6.4 or later
 - PHP 7.4 or later
 - WooCommerce 8.0 or later
@@ -36,14 +36,14 @@ Works with Elementor, Bricks and the block editor (shortcode).
 ## Setting up
 
 1. Create a page called "Sell with us" and add the shortcode below.
-2. In **Lean > Vendors** set the commission rate, whether new vendor products need your review, and how many days after completion earnings become due.
+2. In **Lean > Vendors** set the shop commission (a percentage, a fixed amount per item, or both), whether new vendor products need your review, and how many days after completion earnings become due.
 3. Approve applications as they come in.
 4. Record payouts when you pay vendors (bank transfer, PayPal, or however you agreed).
 
 ## For vendors
 
 - A dashboard inside My Account, with no wp-admin access
-- Add and edit products: name, price, sale price, stock, descriptions, categories and photo
+- Add and edit simple and variable products: name, price, sale price, stock, SKU, descriptions, categories, a main photo and a gallery
 - Orders with only their items and the address to send to; mark them shipped (with tracking if Lean Invoices is active)
 - Earnings: sales, commission, what is due and what has been paid
 - A store page at yourshop.com/vendor/store-name/
@@ -51,10 +51,25 @@ Works with Elementor, Bricks and the block editor (shortcode).
 ## For you
 
 - Approve, decline, pause and reactivate vendors
-- One commission rate, or a rate per vendor
+- Commission for the shop, per vendor or per product, as a percentage, a fixed amount per item, or both
 - Refunds and cancellations take the vendor's share back automatically
 - Orders complete when every vendor has shipped
 - "Sold by" on products, in the shop and in the cart
+
+## Products with options (1.1.0)
+
+In the vendor dashboard, vendors choose **With options**, name each option (for example Size: Small, Medium, Large), press **Save options and add every combination**, then set a price, sale price, stock, SKU and photo for each. A product with no priced combination stays a draft. Vendors can also add a gallery (up to 10 extra photos, JPG, PNG or WebP up to 5 MB), weight, sizes and shipping class, or make a product virtual or downloadable with their own files (PDF, ZIP, EPUB, MP3, JPG or PNG up to 50 MB). They only see and use their own uploads.
+
+
+## Commission levels (1.1.0)
+
+Each level is a percentage plus an optional fixed amount per item: the shop's in Settings, the vendor's in Lean > Vendors, and the product's in the Vendor box when editing it. The product's commission comes first, then the vendor's, then the shop's. Commission never exceeds what the customer paid for the item, and each sale keeps the commission that applied at the time.
+
+
+## Reviewing products (1.1.0)
+
+With review turned on, new vendor products appear in **Products to review** with **Approve** and **Send back** (with a note for the vendor). Your dashboard reminds you when products are waiting, and the vendor is emailed when their product goes online. Stripe Connect or other automatic payouts are not included: you still pay vendors yourself and record the payout.
+
 
 ## Shortcodes
 

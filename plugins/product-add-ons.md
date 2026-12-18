@@ -10,7 +10,7 @@ Engraving text, a choice of font, gift wrap, a logo upload, a size that sets the
 
 ## Features
 
-- Conditional logic: show fields when other answers match
+- Conditional logic on other answers or the chosen variation
 - One group of fields for every product, categories or chosen products
 - Live price breakdown under the fields
 - One-time charges on their own line
@@ -21,7 +21,7 @@ Engraving text, a choice of font, gift wrap, a logo upload, a size that sets the
 
 ## Requirements
 
-- Version 1.1.0
+- Version 1.2.0
 - WordPress 6.4 or later
 - PHP 7.4 or later
 - WooCommerce 8.0 or later
@@ -57,10 +57,14 @@ A live breakdown of product, options, one-time charges and total shows under the
 
 Show or hide any field when other fields match: is, is not, has any value, is empty, contains, greater than, less than. Combine rules with all or any.
 
+Rules can also check the variation the customer picks (choose an attribute such as Size and a value), so a field appears only for some sizes or colours. On simple products, rules can check the product's own attributes, so one shared group can behave differently per product. The server applies the same rules when pricing the basket.
+
 
 ## Name your price
 
-Donations, pay what you want and tips: a suggested price, a minimum and maximum, quick amount buttons, and the exact amount kept. Works on simple and variable products. Express pay buttons are hidden on these products, because they would charge the stored price.
+Donations, pay what you want and tips: a suggested price, a minimum and maximum, quick amount buttons, and the exact amount kept. Works on simple and variable products, and each variation can have its own suggested, minimum and maximum amount (left empty, the product's amounts apply). Express pay buttons are hidden on these products, because they would charge the stored price.
+
+On Lean Subscriptions products billed through Stripe, the customer's amount becomes the recurring price, and the Subscribe button shows it. It is not available on subscriptions renewed by invoice or with a separate yearly price, because renewals and billing switches there use the product's stored price.
 
 
 ## Where fields appear
@@ -71,6 +75,11 @@ Inside the add-to-cart form automatically in classic and block themes. In builde
 ## Uploads
 
 Uploaded files go to `wp-content/uploads/lean-product-addons/` with a random prefix and folder listing turned off. Files are checked by content and extension; script files are never accepted.
+
+
+## Text rules (1.2.0)
+
+On a short or long text field, choose a rule: letters only, numbers only, email, phone, or your own pattern (a regular expression) with your own message. The check runs in the browser and again on the server. A pattern that does not work is ignored rather than blocking every customer.
 
 
 ## Shortcodes

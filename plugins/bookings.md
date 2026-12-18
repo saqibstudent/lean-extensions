@@ -25,10 +25,12 @@ Tick "Bookable" on a product and customers pick a date and time before adding it
 - Upcoming and past bookings list with confirm, cancel and done
 - Booking time in order emails
 - Calendar in the add-to-cart form, or anywhere with a shortcode
+- Add bookings by hand for phone and walk-in customers
+- Optional time slots in each customer's own time zone
 
 ## Requirements
 
-- Version 1.3.0
+- Version 1.4.0
 - WordPress 6.4 or later
 - PHP 7.4 or later
 - WooCommerce 8.0 or later
@@ -64,7 +66,7 @@ Availability is checked when a booking is added, when the basket is shown and ag
 
 ## Managing bookings
 
-**Lean > Bookings** lists upcoming and past bookings by day, with filters, and lets you confirm, cancel or mark them done. Customers see theirs under **My Account > Bookings**, and order emails show the booking time.
+**Lean > Bookings** lists upcoming and past bookings by day, with filters, and lets you confirm, cancel or mark them done. Use **Add booking** to take a booking by phone or in person (see below). Customers see theirs under **My Account > Bookings**, and order emails show the booking time.
 
 
 ## Reminders and calendar files
@@ -107,6 +109,21 @@ Add resources used by several products in Lean > Bookings > Resources, then tick
 Paste calendar addresses (for example Google Calendar's secret address in iCal format, Apple, Outlook, Airbnb or Booking.com) on a product or a shared resource. Busy times are imported every hour, or straight away with Sync now, and block those times. With the outgoing calendar feed this keeps both calendars in step. Imported times are never sent back out, and the last good copy is kept if a calendar can't be reached. Events shown as available (not busy) don't block. Public holiday calendars mark every day that way, so add holidays to **Closed dates** instead; the sync table tells you how many events were shown as available.
 
 
+## Manual bookings (1.4.0)
+
+Go to **Lean > Bookings > Add booking**. Choose the product, then the date and time (or days), persons and resource, and the customer's email: an existing customer gets it in their account, anyone else is a guest. Then choose **No order** (confirmed at once, no emails), **Order awaiting payment** (the customer is emailed a pay link and the place is held until it is paid or you cancel it) or **Order marked as paid** (sends the usual confirmation and reminder). The price comes from the product, or enter your own. Availability is checked as for customers, apart from the minimum notice; tick **Ignore availability** only when you mean to overbook. Deposits are not used for bookings added here.
+
+
+## Customer time zones (1.4.0)
+
+Off by default. Tick **Show time slots in the customer's own time zone** under **Lean > Bookings > Settings**. The product page then shows each slot in the time zone of the customer's browser, with the shop time on hover and in the summary. Bookings are still stored in your shop's time zone, so your admin, calendar and feeds don't change. The basket, order and reminder emails show the time zone with each time, plus the customer's own time when it is different.
+
+
+## Reminder retries (1.4.0)
+
+If a reminder can't be sent (for example the mail server is down), it is tried again an hour later, up to 3 more times, and never sent twice. The order notes say what happened.
+
+
 ## Shortcodes
 
 | Shortcode | What it does |
@@ -116,7 +133,7 @@ Paste calendar addresses (for example Google Calendar's secret address in iCal f
 ## Questions
 
 **Which time zone is used?**  
-Your site's time zone under Settings > General.
+Your site's time zone under Settings > General. With customer time zones turned on, customers see time slots in their own time zone on the product page and emails show both, but the booking itself is always kept in your time zone.
 
 **Can customers book variable products?**  
 Bookings work on simple products in this version.
