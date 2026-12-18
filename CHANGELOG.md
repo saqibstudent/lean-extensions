@@ -17,4 +17,4 @@
 - Lean Invoices 1.4.2
 - Lean Bulk Prices 1.1.1
 - Lean Checkout Fields 1.2.1
-- Lean Vendors 1.1.1
+- Lean Vendors 1.1.2

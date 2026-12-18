@@ -20,7 +20,7 @@ Sellers apply, add products and ship orders from their own dashboard in My Accou
 
 ## Requirements
 
-- Version 1.1.1
+- Version 1.1.2
 - WordPress 6.4 or later
 - PHP 7.4 or later
 - WooCommerce 8.0 or later
