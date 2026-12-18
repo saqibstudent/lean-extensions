@@ -73,7 +73,7 @@ Tick **Sell as one assembled product** in the Bundle tab. The bundle goes into t
 ## Questions
 
 **Can a bundle contain variable products?**  
-Choose a specific variation, for example "T-shirt – Large".
+Yes. Pick a specific variation, for example "T-shirt – Large", or let the customer choose the option when they buy the bundle.
 
 **Can a bundle contain another bundle?**  
 No, to keep stock and pricing clear.

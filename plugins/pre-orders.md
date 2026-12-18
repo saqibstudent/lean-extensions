@@ -11,6 +11,7 @@ Take pre-orders with a release date, paid now or paid at release. When something
 ## Features
 
 - Pay-at-release works with any payment method
+- Deposits: part now, the balance by pay link at release
 - Optional pre-order fee per product
 - Email everyone who pre-ordered, change the release date or cancel all at once
 - Keep pre-orders in their own checkout if you prefer
@@ -22,7 +23,7 @@ Take pre-orders with a release date, paid now or paid at release. When something
 
 ## Requirements
 
-- Version 1.1.0
+- Version 1.2.0
 - WordPress 6.4 or later
 - PHP 7.4 or later
 - WooCommerce 8.0 or later
@@ -48,6 +49,11 @@ Works with Elementor, Bricks and the block editor.
 - On the release date, or when you click **Release now**, paid orders move to Processing and the customer is told it is on its way
 - Optional: keep pre-orders in their own checkout, so nothing waits for them
 - Works with the block checkout and the classic checkout
+
+## Deposits
+
+Take part of the price now and the rest at release. Set a shop default under **Lean > Pre-Orders > Settings > Deposits** and override it on each product in the Inventory tab: no deposit, deposit required, or let customers choose **Pay deposit** or **Pay in full**. The deposit is a percentage or a fixed amount per item; shipping and any pre-order fee are paid with it. The basket and both checkouts show **Due at release** under the totals. At release the order goes on hold and the customer is emailed a link to pay the balance with any payment method you offer, with a reminder after a few days (you choose) and hourly retries if the email cannot be sent. The order screen shows the deposit, the balance and its status, with buttons to resend the link or mark the balance as paid, and My Account shows a **Pay balance** button.
+
 
 ## Back in stock
 

@@ -14,6 +14,7 @@ Tick "Bookable" on a product and customers pick a date and time before adding it
 - Resources such as boats, rooms or staff, each with its own places
 - Calendar feed for Google, Apple and Outlook, and a month and week calendar
 - Deposits with the balance requested before the booking
+- Reminder email before each booking, with an "Add to calendar" file
 - Resources shared across products
 - Import busy times from Google, Apple, Outlook or Airbnb calendars
 - Opening hours per weekday, with breaks
@@ -27,7 +28,7 @@ Tick "Bookable" on a product and customers pick a date and time before adding it
 
 ## Requirements
 
-- Version 1.2.1
+- Version 1.3.0
 - WordPress 6.4 or later
 - PHP 7.4 or later
 - WooCommerce 8.0 or later
@@ -66,6 +67,11 @@ Availability is checked when a booking is added, when the basket is shown and ag
 **Lean > Bookings** lists upcoming and past bookings by day, with filters, and lets you confirm, cancel or mark them done. Customers see theirs under **My Account > Bookings**, and order emails show the booking time.
 
 
+## Reminders and calendar files
+
+Customers get a reminder email a set number of hours before a confirmed booking: 24 by default under **Lean > Bookings > Settings**, with an override on each product (0 turns it off). It is a WooCommerce email, so you can change the subject and text or turn it off in WooCommerce > Settings > Emails. It is sent once, moves if the booking time changes, and is not sent for cancelled or refunded bookings. The order confirmation emails and the reminder carry an "Add to calendar" file for Google, Apple or Outlook, and a **Location** set on the product appears in both.
+
+
 ## Page builders
 
 The calendar appears inside the add-to-cart form automatically, with a fallback for builders that don't use the standard hook. You can also place it with the shortcode below.
@@ -98,7 +104,7 @@ Add resources used by several products in Lean > Bookings > Resources, then tick
 
 ## Calendar import (1.2.0)
 
-Paste calendar addresses (for example Google Calendar's secret address in iCal format, Apple, Outlook, Airbnb or Booking.com) on a product or a shared resource. Busy times are imported every hour, or straight away with Sync now, and block those times. With the outgoing calendar feed this keeps both calendars in step. Imported times are never sent back out, and the last good copy is kept if a calendar can't be reached. Events marked as free (show as available) don't block. Public holiday calendars mark every day that way, so add holidays to **Closed dates** instead; the sync table tells you how many events were free.
+Paste calendar addresses (for example Google Calendar's secret address in iCal format, Apple, Outlook, Airbnb or Booking.com) on a product or a shared resource. Busy times are imported every hour, or straight away with Sync now, and block those times. With the outgoing calendar feed this keeps both calendars in step. Imported times are never sent back out, and the last good copy is kept if a calendar can't be reached. Events shown as available (not busy) don't block. Public holiday calendars mark every day that way, so add holidays to **Closed dates** instead; the sync table tells you how many events were shown as available.
 
 
 ## Shortcodes

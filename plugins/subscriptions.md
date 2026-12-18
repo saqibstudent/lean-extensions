@@ -20,7 +20,7 @@ Turn any product into a monthly or yearly subscription. Stripe handles the sched
 
 ## Requirements
 
-- Version 1.4.1
+- Version 1.5.0
 - WordPress 6.2 or later
 - PHP 7.4 or later
 - WooCommerce 8.0 or later
@@ -54,6 +54,11 @@ Stripe Billing runs the schedule, the retries and card updates. Lean Subscriptio
 ## Customers and My Account
 
 Customers see every subscription under **My Account > Subscriptions**, where they can cancel, resume and update their card. Card details are stored by Stripe and never reach your site.
+
+
+## Skip and pause
+
+Turn these on under **Lean > Subscriptions > Pause and skip** (both are off until you do). **Skip next payment** moves the next renewal on by one period, with a limit per 12 months. **Pause** stops payments for up to the number of billing periods you allow, or until the customer resumes if you permit that. Customers see "Paused until" with a **Resume now** button, and you can skip, pause or resume any subscription from the list. With Stripe renewals Lean uses the pause collection feature in Stripe, so no payment is taken and no renewal order is created for those periods; with invoice renewals no invoice is sent. A minimum term is extended by the time skipped or paused, and members of a Lean Memberships plan keep their access while paused. Emails go to the customer and to you, and can be edited in WooCommerce > Settings > Emails.
 
 
 ## Managing subscriptions

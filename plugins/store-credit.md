@@ -10,6 +10,7 @@ Four extensions shops usually buy separately. Every change of credit is written 
 
 ## Features
 
+- Printable PDF gift cards with a QR code
 - Coupon links for emails, adverts and QR codes
 - Gift-with-purchase coupons
 - New-customers-only coupons
@@ -21,7 +22,7 @@ Four extensions shops usually buy separately. Every change of credit is written 
 
 ## Requirements
 
-- Version 1.1.0
+- Version 1.2.0
 - WordPress 6.4 or later
 - PHP 7.4 or later
 - WooCommerce 8.0 or later
@@ -44,6 +45,11 @@ Works with Elementor, Bricks and the block editor.
 ## Gift cards
 
 Customers choose an amount, add the recipient's name and email, a message, and send now or on a date. When the order is paid each card gets a unique code and the recipient gets an email. Codes are entered in the normal coupon box, in the classic and the block checkout, and can be used over several orders until the balance runs out.
+
+
+## Printable PDF gift cards
+
+Each gift card email carries a PDF of the card: your logo and colours, the amount, the code, the expiry date, the names and message, and a QR code that opens your shop with the card applied (or shows the code, if coupon links are off). Choose a card-sized PDF or an A4 sheet to print and cut out, and set the logo, colours and footer under **Lean > Store Credit > Settings**, with a sample preview. Buyers can download the PDF from the order in My Account, and you can from the admin screen of each card. The PDF is made on your own server.
 
 
 ## Customer wallet
@@ -76,7 +82,7 @@ Gift card products are set to no tax, because tax is charged when the card is sp
 No. Gift cards and store credit are both money, so neither can buy more of either.
 
 **Do gift cards expire?**  
-Only if you set months on the product. In the UK and EU, gift cards usually need to last at least 12 months.
+Only if you set months on the product. In many places (for example the UK, the EU and several US states) gift cards must last at least 12 months, so check the rules where you sell.
 
 **Where do I find my licence key?**  
 On your order confirmation, in the order email, and under My account > Licences on leanextensions.com.

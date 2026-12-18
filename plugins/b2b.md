@@ -4,7 +4,7 @@
 
 Wholesale prices, quantity rules and tiers, and request a quote.
 
-Wholesale prices and a wholesale role, quantity rules and price tiers, a minimum order, trade-only mode and a full request-a-quote flow that ends with an "Accept and pay" link.
+Wholesale prices and a wholesale role, trade account applications you approve, quantity rules and price tiers, a minimum order, trade-only mode and a full request-a-quote flow that ends with an "Accept and pay" link.
 
 **[Get Lean B2B](https://leanextensions.com/plugins/b2b/)** · [Full documentation](https://leanextensions.com/docs/b2b/) · [Compare with Wholesale Prices](https://leanextensions.com/compare/wholesale-prices/)
 
@@ -20,7 +20,7 @@ Wholesale prices and a wholesale role, quantity rules and price tiers, a minimum
 
 ## Requirements
 
-- Version 1.1.0
+- Version 1.2.0
 - WordPress 6.4 or later
 - PHP 7.4 or later
 - WooCommerce 8.0 or later
@@ -36,8 +36,9 @@ Works with Elementor, Bricks and the block editor.
 ## Setting up
 
 1. For quantity rules and price tiers, edit a product and open the **Quantity & pricing** tab: **Minimum quantity**, **Maximum quantity**, **Sold in multiples of**, and tiers such as "10+ save 10%".
-2. For wholesale, give customers the **Wholesale customer** role and set a store-wide discount or a **Wholesale price** per product or variation.
-3. Store-wide options (minimum order, trade-only mode, quotes) are under **Lean > B2B and Quotes**.
+2. For wholesale, set a store-wide discount or a **Wholesale price** per product or variation. Customers get wholesale prices once they have the **Wholesale customer** role: approve their trade application, or give them the role on their user profile.
+3. To let customers apply, open **Lean > B2B and Quotes > Trade accounts**, tick **Accept applications** and save. A page with the `[lean_wholesale_register]` form is made for you.
+4. Store-wide options (minimum order, trade-only mode, quotes) are under **Lean > B2B and Quotes**.
 
 ## Quantity rules and tiers
 
@@ -47,6 +48,11 @@ The quantity box on product pages, the cart and the block cart follows the rules
 ## Wholesale
 
 Wholesale customers see "Wholesale" prices, tiers apply on top, and you can set a separate minimum order value for them. Trade-only mode hides prices and buying from visitors who aren't logged in.
+
+
+## Trade accounts
+
+Visitors apply with their company, VAT or tax number, phone, website and a message, and get an account; logged-in customers apply without the account fields. You approve or decline each application under **Trade accounts**, and approved customers see wholesale prices straight away. Emails go to you and the customer at each step and can be edited in WooCommerce > Settings > Emails. Options: approve automatically, and make the VAT number required. There is one wholesale group, no reason field when you decline, and no file uploads on the form.
 
 
 ## Request a quote

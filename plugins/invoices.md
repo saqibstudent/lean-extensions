@@ -4,7 +4,7 @@
 
 PDF invoices, packing slips, credit notes, VAT, accountant exports and tracking.
 
-Invoices, proformas, packing slips and credit notes with numbering that never skips or repeats, VAT handling, exports for your accountant and shipment tracking with carrier links.
+Invoices, proformas, packing slips and credit notes with numbering that never repeats, VAT handling, exports for your accountant and shipment tracking with carrier links.
 
 **[Get Lean Invoices](https://leanextensions.com/plugins/invoices/)** · [Full documentation](https://leanextensions.com/docs/invoices/) · [Compare with Print Invoices & Packing Lists](https://leanextensions.com/compare/print-invoices-packing-lists/)
 
@@ -15,7 +15,7 @@ Invoices, proformas, packing slips and credit notes with numbering that never sk
 - Continue the numbers of your old invoice plugin
 - VAT number field checked with VIES
 - EU reverse charge with the legal note
-- UBL 2.1 e-invoice export (PEPPOL BIS 3.0)
+- E-invoices: UBL, CII and Factur-X/ZUGFeRD (EN 16931)
 - CSV and one-PDF exports for any period
 - Automatic weekly or monthly email to your accountant
 - Customers download from My Account
@@ -24,7 +24,7 @@ Invoices, proformas, packing slips and credit notes with numbering that never sk
 
 ## Requirements
 
-- Version 1.2.0
+- Version 1.3.0
 - WordPress 6.4 or later
 - PHP 7.4 or later
 - WooCommerce 8.0 or later
@@ -55,7 +55,7 @@ Numbers come from one atomic database counter, so two orders paid at the same mo
 
 ## For you and your accountant
 
-The Invoices list has period filters and net, VAT and total figures. Download a CSV, or every document of a period as one PDF, or send them automatically to your accountant each week or month. E-invoices export as UBL 2.1 XML (PEPPOL BIS Billing 3.0).
+The Invoices list has period filters and net, VAT and total figures. Download a CSV, or every document of a period as one PDF, or send them automatically to your accountant each week or month. E-invoices: choose UBL, CII or Factur-X/ZUGFeRD under **Lean > Invoices > E-invoices**. All three follow the EN 16931 data model and cover invoices and credit notes. Factur-X puts the CII XML inside the PDF invoice, so customers get one file that people and accounting software can both read. The XML can be downloaded from the order screen and My Account, or attached to the invoice email. Set your VAT number first: the dashboard warns you if it is missing. Not included: Peppol network sending and XRechnung.
 
 
 ## Shipment tracking
