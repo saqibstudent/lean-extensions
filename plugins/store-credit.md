@@ -25,7 +25,7 @@ Four extensions shops usually buy separately. Every change of credit is written 
 
 ## Requirements
 
-- Version 1.3.0
+- Version 1.3.1
 - WordPress 6.4 or later
 - PHP 7.4 or later
 - WooCommerce 8.0 or later
@@ -42,7 +42,7 @@ Works with Elementor, Bricks and the block editor.
 
 1. Gift cards: edit a simple product, tick **Gift card**, and set the **Gift card amounts**. Optionally allow a **Custom amount** with a minimum and maximum, and set **Expires after (months)**.
 2. Wallet top-ups: set **Delivered as** to "Store credit added to the buyer's account".
-3. Cashback, coupon links and other options are under **Lean > Store Credit**.
+3. Cashback, coupon links and other options are on the **Settings** tab of **Lean > Store Credit**.
 4. Add the balance checker to a page with the shortcode below.
 
 ## Gift cards
@@ -52,7 +52,7 @@ Customers choose an amount, add the recipient's name and email, a message, and s
 
 ## Printable PDF gift cards
 
-Each gift card email carries a PDF of the card: your logo and colours, the amount, the code, the expiry date, the names and message, and a QR code that opens your shop with the card applied (or shows the code, if coupon links are off). Choose a card-sized PDF or an A4 sheet to print and cut out, and set the logo, colours and footer under **Lean > Store Credit > Settings**, with a sample preview. Buyers can download the PDF from the order in My Account, and you can from the admin screen of each card. The PDF is made on your own server.
+Each gift card email carries a PDF of the card: your logo and colours, the amount, the code, the expiry date, the names and message, and a QR code that opens your shop with the card applied (or shows the code, if coupon links are off). Choose a card-sized PDF or an A4 sheet to print and cut out, and set the logo, colours and footer under **Lean > Store Credit > Settings**, in the **Printable gift cards** card, with a sample preview. Buyers can download the PDF from the order in My Account, and you can from each card's own screen (open it from the **Gift cards** tab). The PDF is made on your own server.
 
 
 ## Customer wallet
@@ -60,7 +60,7 @@ Each gift card email carries a PDF of the card: your logo and colours, the amoun
 - Store credit is taken off the next order automatically; customers can remove it to keep it for later
 - Refund any amount to store credit from the order screen instead of the card
 - Cashback: a percentage back as credit on completed orders, taken back if the order is refunded
-- Customers see every change under **My Account > Store credit**
+- Customers see every change under **My Account > Store credit**; you see balances and each customer's history on the **Customer credit** tab, and use **Add or take credit** at the top to change one
 - Every change is written to a ledger, one at a time per customer, so two orders can never spend the same credit
 
 ## Smart coupons
@@ -68,18 +68,18 @@ Each gift card email carries a PDF of the card: your logo and colours, the amoun
 - Coupon links: add `?coupon=CODE` to any link
 - Gift product: a product added at no cost while the coupon is applied
 - **New customers only** and coupons for chosen roles
-- Bulk codes: up to 1,000 single-use codes with a CSV
+- Bulk codes: up to 1,000 single-use codes with a CSV, on the **Bulk coupons** tab
 
 ## Gift cards and store credit as payment (1.3.0)
 
-Under **Lean > Store Credit > Settings**, tick **Apply gift cards and store credit as payment, after VAT and delivery**. It is on for new installs and off for shops that upgrade, until you turn it on. Cards and credit then pay towards the order total after VAT, the way money does: they can pay for delivery, VAT stays on the full price (HMRC treats a gift card that can be spent on different things as a multi-purpose voucher; see VAT Notice 700/7, section 9), and no payment method is needed if they cover the whole order. Customers type the code in the coupon box, and a "Gift card" row with a Remove link appears above the total, in both checkouts. Emails, My Account and invoices show "Paid with gift card". The balance is taken when the order is placed, under a lock, so one card can never pay for two orders. With the setting off, cards work as before, like a fixed basket coupon.
+Under **Lean > Store Credit > Settings**, in the **Gift cards and store credit at checkout** card, tick **Apply gift cards and store credit as payment, after VAT and delivery**. It is on for new installs and off for shops that upgrade, until you turn it on. Cards and credit then pay towards the order total after VAT, the way money does: they can pay for delivery, VAT stays on the full price (HMRC treats a gift card that can be spent on different things as a multi-purpose voucher; see VAT Notice 700/7, section 9), and no payment method is needed if they cover the whole order. Customers type the code in the coupon box, and a "Gift card" row with a Remove link appears above the total, in both checkouts. Emails, My Account and invoices show "Paid with gift card". The balance is taken when the order is placed, under a lock, so one card can never pay for two orders. With the setting off, cards work as before, like a fixed basket coupon.
 
 Refunds: cancelling, failing or fully refunding the order gives everything back. For a partial refund, use "Give back to the gift card or store credit" in the Store credit box on the order screen.
 
 
 ## Import, resend and PDF options (1.3.0)
 
-Import existing cards under **Lean > Store Credit > Import cards**: a CSV with code, balance and optionally expiry, recipient email, original value and a note. You see a preview with any problems first, nothing is saved until you confirm, and existing codes are never changed. Each card's screen has **Resend gift card email**, to the same or a corrected address. In the PDF settings, choose whether a card downloaded after part of it was spent shows the original value, the balance left, or both; logos can now be SVG or WebP as well as PNG, JPG or GIF.
+Import existing cards under **Lean > Store Credit > Import cards**: a CSV with code, balance and optionally expiry, recipient email, original value and a note. You see a preview with any problems first, nothing is saved until you confirm, and existing codes are never changed. Each card's own screen (open it from the **Gift cards** tab) has **Resend gift card email**, to the same or a corrected address. In the **Printable gift cards** settings, choose whether a card downloaded after part of it was spent shows the original value, the balance left, or both; logos can now be SVG or WebP as well as PNG, JPG or GIF.
 
 
 ## Shortcodes

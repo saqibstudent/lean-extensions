@@ -24,7 +24,7 @@ Invoices, proformas, packing slips and credit notes with numbering that never re
 
 ## Requirements
 
-- Version 1.4.0
+- Version 1.4.2
 - WordPress 6.4 or later
 - PHP 7.4 or later
 - WooCommerce 8.0 or later
@@ -38,11 +38,11 @@ Works with Works with any theme or builder.
 
 ## Setting up
 
-1. Go to **Lean > Invoices > Settings**, add your logo, address, footer and bank details.
+1. Go to **Lean > Invoices > Settings**. Under **Business**, add your logo, address, footer and bank details.
 2. Under **Design**, pick a layout, your colours, font and logo size, and click **Preview invoice with these settings** to check it before you save.
-3. Choose when invoices are created (paid or completed) and which customer emails get the PDF attached.
-4. Set the number format: prefix and suffix with {Y}, {y} and {m}, padding, a yearly reset, and the next number if you are moving from another invoice plugin.
-5. Optional: turn on the VAT number field, number checks and reverse charge under **Customers and VAT**, the e-invoice format under **E-invoices**, and the accountant email under **Accountant**.
+3. Under **Numbering**, choose when invoices are created (paid or completed), and under **Emails**, which customer emails get the PDF attached.
+4. Also under **Numbering**, set the number format: prefix and suffix with {Y}, {y} and {m}, padding, a yearly reset, and the next number if you are moving from another invoice plugin.
+5. Optional: turn on the VAT number field, number checks and reverse charge under **VAT**, the e-invoice format under **E-invoices**, and the accountant email under **Accountant**.
 
 ## Documents
 
@@ -55,12 +55,12 @@ Numbers come from one atomic database counter, so two orders paid at the same mo
 
 ## For you and your accountant
 
-The Invoices list has period filters and net, VAT and total figures. Download a CSV, or every document of a period as one PDF, or send them automatically to your accountant each week or month. E-invoices: choose UBL, XRechnung, CII or Factur-X/ZUGFeRD under **Lean > Invoices > E-invoices**. All follow the EN 16931 data model and cover invoices and credit notes. Factur-X puts the CII XML inside the PDF invoice, so customers get one file that people and accounting software can both read. The XML can be downloaded from the order screen and My Account, or attached to the invoice email. Set your VAT number first: the dashboard warns you if it is missing. Not included: sending over the Peppol network (see Peppol below).
+The **Documents** tab of **Lean > Invoices** lists invoices, credit notes and proformas, with a period filter, search by document, order or customer, and net, VAT and total figures. The buttons at the top download a CSV, every document of the period as one PDF, or a ZIP of the e-invoices, following the view and period you chose; or send them automatically to your accountant each week or month. E-invoices: choose UBL, XRechnung, CII or Factur-X/ZUGFeRD under **Lean > Invoices > Settings > E-invoices**. All follow the EN 16931 data model and cover invoices and credit notes. Factur-X puts the CII XML inside the PDF invoice, so customers get one file that people and accounting software can both read. The XML can be downloaded from the order screen and My Account, or attached to the invoice email. Set your VAT number first: the dashboard warns you if it is missing. Not included: sending over the Peppol network (see Peppol below).
 
 
 ## Shipment tracking
 
-Add tracking numbers on the order screen (Royal Mail, DPD, Evri, DHL, UPS, FedEx, USPS and more). One tick completes the order and emails the customer a Track link. Import many from a CSV, with several parcels per order.
+Add tracking numbers on the order screen (Royal Mail, DPD, Evri, DHL, UPS, FedEx, USPS and more). One tick completes the order and emails the customer a Track link. Import many from a CSV, with several parcels per order. The **Tracking** tab lists orders with tracking numbers and paid orders still waiting for one.
 
 
 ## Design that matches your brand
@@ -78,24 +78,24 @@ Choose DejaVu Sans, Helvetica, Times or Courier, or upload your own TrueType fon
 
 ## Peppol and XRechnung (1.4.0)
 
-Under **E-invoices**, choose **Your Peppol ID scheme** and enter **Your Peppol ID** (your access point or e-invoicing provider gives you this); without one, your VAT number is used with its country scheme, for example 9932:GB123456789. Tick **Buyer Peppol ID** and **Buyer reference** to add optional fields at checkout (classic and block); staff can add or correct both on the order screen. UBL files then carry both electronic addresses and the buyer reference Peppol requires. Choose **XRechnung** for German public bodies: the buyer reference holds their Leitweg-ID, and XRechnung needs a contact name, phone and email in your business details.
+Under **Lean > Invoices > Settings > E-invoices**, choose **Your Peppol ID scheme** and enter **Your Peppol ID** (your access point or e-invoicing provider gives you this); without one, your VAT number is used with its country scheme, for example 9932:GB123456789. Tick **Buyer Peppol ID** and **Buyer reference** to add optional fields at checkout (classic and block); staff can add or correct both on the order screen. UBL files then carry both electronic addresses and the buyer reference Peppol requires. Choose **XRechnung** for German public bodies: the buyer reference holds their Leitweg-ID, and XRechnung needs a contact name, phone and email in your business details.
 
 Sample UBL and XRechnung files made with test data passed the official Peppol BIS 3 and XRechnung rule sets. Check your own with a validator before you go live, using a test order with made-up details. Lean Invoices makes the files; sending them over the Peppol network needs an access point from an e-invoicing provider.
 
 
 ## E-invoices for your accountant (1.4.0)
 
-Under **Accountant**, tick **E-invoices** to attach a ZIP of the XML files to the weekly or monthly email, in the format chosen under E-invoices (CII for Factur-X). The Invoices list also has **Download e-invoices (ZIP)** for any period.
+Under **Lean > Invoices > Settings > Accountant**, tick **E-invoices** to attach a ZIP of the XML files to the weekly or monthly email, in the format chosen under E-invoices (CII for Factur-X). The **Documents** tab also has a **Download e-invoices (ZIP)** button at the top, for any period.
 
 
 ## UK VAT numbers (1.4.0)
 
-UK numbers entered at checkout are always checked for the right format and check digits. To have HMRC confirm them too, register an application on the HMRC Developer Hub, subscribe it to the "Check a UK VAT number" API, and enter its client ID and secret under **UK VAT numbers (HMRC)**. Reverse charge still applies to EU numbers only.
+UK numbers entered at checkout are always checked for the right format and check digits. To have HMRC confirm them too, register an application on the HMRC Developer Hub, subscribe it to the "Check a UK VAT number" API, and enter its client ID and secret in the **UK VAT numbers (HMRC)** card under **Settings > VAT**. Reverse charge still applies to EU numbers only.
 
 
 ## Fonts and logos (1.4.0)
 
-Upload your own TrueType font under Design; it is embedded, so it is used in every PDF. A CMYK JPEG logo is converted to RGB for Factur-X files.
+Upload your own TrueType font under Settings > Design; it is embedded, so it is used in every PDF. A CMYK JPEG logo is converted to RGB for Factur-X files.
 
 
 ## Questions

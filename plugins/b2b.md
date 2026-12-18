@@ -20,7 +20,7 @@ Wholesale prices and a wholesale role, trade account applications you approve, q
 
 ## Requirements
 
-- Version 1.3.0
+- Version 1.3.2
 - WordPress 6.4 or later
 - PHP 7.4 or later
 - WooCommerce 8.0 or later
@@ -37,8 +37,8 @@ Works with Elementor, Bricks and the block editor.
 
 1. For quantity rules and price tiers, edit a product and open the **Quantity & pricing** tab: **Minimum quantity**, **Maximum quantity**, **Sold in multiples of**, and tiers such as "10+ save 10%".
 2. For wholesale, set a store-wide discount or a **Wholesale price** per product or variation. Customers get wholesale prices once they have the **Wholesale customer** role: approve their trade application, or give them the role on their user profile.
-3. To let customers apply, open **Lean > B2B and Quotes > Trade accounts**, tick **Accept applications** and save. A page with the `[lean_wholesale_register]` form is made for you.
-4. Store-wide options (minimum order, trade-only mode, quotes) are under **Lean > B2B and Quotes**.
+3. To let customers apply, open **Lean > B2B and Quotes > Settings > Trade accounts**, tick **Let customers apply for a trade account** and save. A page with the `[lean_wholesale_register]` form is made for you.
+4. Store-wide options are on the **Settings** tab of **Lean > B2B and Quotes**: minimum orders and trade-only mode under **General**, quotes under **Quotes**.
 
 ## Quantity rules and tiers
 
@@ -52,12 +52,12 @@ Wholesale customers see "Wholesale" prices, tiers apply on top, and you can set 
 
 ## Trade groups and customer prices
 
-Add groups such as Trade and Distributor under **Lean > B2B and Quotes**, each with a store-wide discount, a minimum order and prices on each product or variation. Choose a customer’s group when you approve them, or on their user profile. To give one customer their own price, use **Trade pricing** on their user profile or **Customer prices** on the product: a fixed price or a percentage off one product, one variation or everything. The price used is the customer price, then the group price, then the wholesale price, then the normal price, with quantity tiers on top. Tiers and quantity rules can also be set on a product category, and products without their own rules use the category’s.
+Add groups such as Trade and Distributor on the **Trade groups** tab of **Lean > B2B and Quotes**, each with a store-wide discount, a minimum order and prices on each product or variation. Choose a customer’s group when you approve them, or on their user profile. To give one customer their own price, use **Trade pricing** on their user profile or **Customer prices** on the product: a fixed price or a percentage off one product, one variation or everything. The price used is the customer price, then the group price, then the wholesale price, then the normal price, with quantity tiers on top. Tiers and quantity rules can also be set on a product category, and products without their own rules use the category’s.
 
 
 ## Trade accounts
 
-Visitors apply with their company, VAT or tax number, phone, website and a message, and get an account; logged-in customers apply without the account fields. You approve or decline each application under **Trade accounts**, and approved customers see wholesale prices straight away. Emails go to you and the customer at each step and can be edited in WooCommerce > Settings > Emails. Options: approve automatically, and make the VAT number required. There is one wholesale group, no reason field when you decline, and no file uploads on the form.
+Visitors apply with their company, VAT or tax number, phone, website and a message, and get an account; logged-in customers apply without the account fields. You approve or decline each application on the **Trade accounts** tab (one at a time or several at once), and approved customers see wholesale prices straight away. Emails go to you and the customer at each step and can be edited in WooCommerce > Settings > Emails. Options, under **Settings > Trade accounts**: approve automatically, and make the VAT number required. There are no file uploads on the form.
 
 
 ## Request a quote
@@ -66,7 +66,7 @@ Visitors apply with their company, VAT or tax number, phone, website and a messa
 - Quote-only products and categories show "Price on request"
 - Each request becomes a WooCommerce order with the status **Quote requested**, so you set prices, shipping and fees in the normal order editor
 - **Send quote** emails the customer the quote, a valid-until date and an **Accept and pay** button
-- A Quotes list shows what needs a price, what is waiting, accepted, declined and expired
+- The **Quotes** tab shows what needs a price, what is waiting, accepted, declined and expired
 
 ## Price order with other Lean plugins
 

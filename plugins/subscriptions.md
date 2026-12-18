@@ -12,7 +12,7 @@ Turn any product into a monthly or yearly subscription. Stripe handles the sched
 
 - A renewal order in WooCommerce for every payment
 - Customers switch monthly/yearly, cancel, resume and update their card in My Account
-- Subscriptions list with status filters and "cancel now"
+- Subscriptions list with status views, search and "Cancel now"
 - Subscribe buttons anywhere with a shortcode or a link
 - Developer hooks for every lifecycle event
 - Works with Lean Product Add-Ons and Lean Memberships
@@ -20,7 +20,7 @@ Turn any product into a monthly or yearly subscription. Stripe handles the sched
 
 ## Requirements
 
-- Version 1.6.0
+- Version 1.6.1
 - WordPress 6.2 or later
 - PHP 7.4 or later
 - WooCommerce 8.0 or later
@@ -36,8 +36,8 @@ Works with Elementor, Bricks and the block editor (shortcode and links).
 ## Setting up
 
 1. Make sure you have a Stripe account. If the WooCommerce Stripe Payment Gateway plugin is set up, its keys are used automatically.
-2. Go to **Lean > Subscriptions**. If no key was found, paste your Stripe secret key.
-3. Click **Connect webhook**, so renewals, failed payments and cancellations sync on their own.
+2. Go to **Lean > Subscriptions > Settings**. Under **Stripe connection**, if no key was found, paste your Stripe secret key.
+3. In the same section click **Connect webhook**, so renewals, failed payments and cancellations sync on their own.
 4. Edit a simple product, open the **General** tab and tick **Subscription**. The regular price is the monthly price.
 5. Optional: add a **Yearly price**, a **Minimum term**, a trial period, a **Sign-up fee** charged with the first payment, or **Bill on day of month** for monthly plans. Customers can switch between monthly and yearly in My Account, with proration.
 6. In the Stripe Dashboard open **Settings > Billing > Customer portal** and press Save once, so customers can update their card.
@@ -58,19 +58,19 @@ Customers see every subscription under **My Account > Subscriptions**, where the
 
 ## Skip and pause
 
-Turn these on under **Lean > Subscriptions > Pause and skip** (both are off until you do). **Skip next payment** moves the next renewal on by one period, with a limit per 12 months. **Pause** stops payments for up to the number of billing periods you allow, or until the customer resumes if you permit that. Customers see "Paused until" with a **Resume now** button, and you can skip, pause or resume any subscription from the list. With Stripe renewals Lean uses the pause collection feature in Stripe, so no payment is taken and no renewal order is created for those periods; with invoice renewals no invoice is sent. A minimum term is extended by the time skipped or paused, and members of a Lean Memberships plan keep their access while paused. Emails go to the customer and to you, and can be edited in WooCommerce > Settings > Emails.
+Turn these on under **Lean > Subscriptions > Settings**, in the **Pause and skip** section (both are off until you do). **Skip next payment** moves the next renewal on by one period, with a limit per 12 months. **Pause** stops payments for up to the number of billing periods you allow, or until the customer resumes if you permit that. Customers see "Paused until" with a **Resume now** button, and you can skip, pause or resume any subscription with the row actions on the Subscriptions tab. With Stripe renewals Lean uses the pause collection feature in Stripe, so no payment is taken and no renewal order is created for those periods; with invoice renewals no invoice is sent. A minimum term is extended by the time skipped or paused, and members of a Lean Memberships plan keep their access while paused. Emails go to the customer and to you, and can be edited in WooCommerce > Settings > Emails.
 
-With invoice renewals, customers can also skip a renewal invoice that is waiting to be paid: the unpaid renewal order is cancelled and the next payment moves on one period. Turn on **Renew now** to let customers on invoice renewals pay their next renewal early; the schedule then moves on from the original date, so no time is lost. Renew now is not available for Stripe renewals, because Stripe cannot renew early without changing the billing day.
+With invoice renewals, customers can also skip a renewal invoice that is waiting to be paid: the unpaid renewal order is cancelled and the next payment moves on one period. Turn on **Early renewal** (Settings, **Renewals** section) to let customers on invoice renewals pay their next renewal early with **Renew now**; the schedule then moves on from the original date, so no time is lost. Renew now is not available for Stripe renewals, because Stripe cannot renew early without changing the billing day.
 
 
 ## Managing subscriptions
 
-The list under **Lean > Subscriptions** has status filters (active, on hold, pending cancel, cancelled) and a **Cancel now** action.
+The **Subscriptions** tab under **Lean > Subscriptions** lists every subscription with status views and counts, search by email, ID or Stripe ID, and sorting by status or next payment. Hover over a row for **Skip next payment**, **Pause…**, **Resume** and **Cancel now**; pausing and cancelling ask you to confirm first, and Cancel now also works on several subscriptions at once.
 
 
 ## Testing
 
-Switch **Mode** to **Test**, paste a test secret key (sk_test_…), click **Connect webhook**, and subscribe with the card 4242 4242 4242 4242.
+In **Lean > Subscriptions > Settings** switch **Mode** to **Test**, paste a test secret key (sk_test_…), click **Connect webhook**, and subscribe with the card 4242 4242 4242 4242.
 
 
 ## Subscribe buttons anywhere
@@ -111,7 +111,7 @@ Set **Renewal payments** to **Invoice by email** to use any payment method. The 
 Anything Stripe Checkout supports for recurring payments in your country: cards, Apple Pay, Google Pay, Link and some bank debits.
 
 **Do I need the WooCommerce Stripe Payment Gateway plugin?**  
-No. If it is installed, its keys are reused. Otherwise paste your secret key in Lean > Subscriptions.
+No. If it is installed, its keys are reused. Otherwise paste your secret key in Lean > Subscriptions > Settings.
 
 **How do I stop licence keys or accounts being created twice?**  
 Renewal orders carry the meta `_lsub_renewal = yes`, so fulfilment code can skip them.

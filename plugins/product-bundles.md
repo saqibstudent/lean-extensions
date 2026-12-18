@@ -25,7 +25,7 @@ Pick the products in a bundle, how many of each, and a fixed price or a percenta
 
 ## Requirements
 
-- Version 1.3.0
+- Version 1.3.1
 - WordPress 6.4 or later
 - PHP 7.4 or later
 - WooCommerce 8.0 or later
@@ -54,7 +54,7 @@ Contents follow the bundle: change the bundle quantity and the contents change w
 
 ## Managing bundles
 
-**Lean > Bundles** lists every bundle with its contents, pricing, price and stock. The Lean dashboard warns you when a published bundle can't be bought because an item is out of stock.
+**Lean > Bundles** lists every bundle with its contents, pricing, price and stock, with **All**, **Assembled** and **Out of stock** views, search, and row actions to edit, view, duplicate or move a bundle to the bin. Options live on the **Settings** tab. The Lean dashboard warns you when a published bundle can't be bought because an item is out of stock.
 
 
 ## Quantities and pick and mix (1.1.0)

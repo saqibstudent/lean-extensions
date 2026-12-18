@@ -22,7 +22,7 @@ Tick "Bookable" on a product and customers pick a date and time before adding it
 - Availability checked in the basket and again at checkout
 - Cancelled, failed or refunded orders release the place
 - My Account > Bookings for customers
-- Upcoming and past bookings list with confirm, cancel and done
+- Bookings list with Upcoming, Today, Past and Cancelled views, and confirm, cancel and done
 - Booking time in order emails
 - Calendar in the add-to-cart form, or anywhere with a shortcode
 - Add bookings by hand for phone and walk-in customers
@@ -30,7 +30,7 @@ Tick "Bookable" on a product and customers pick a date and time before adding it
 
 ## Requirements
 
-- Version 1.4.0
+- Version 1.4.1
 - WordPress 6.4 or later
 - PHP 7.4 or later
 - WooCommerce 8.0 or later
@@ -66,12 +66,12 @@ Availability is checked when a booking is added, when the basket is shown and ag
 
 ## Managing bookings
 
-**Lean > Bookings** lists upcoming and past bookings by day, with filters, and lets you confirm, cancel or mark them done. Use **Add booking** to take a booking by phone or in person (see below). Customers see theirs under **My Account > Bookings**, and order emails show the booking time.
+The **Bookings** tab of **Lean > Bookings** lists bookings grouped by day, with **Upcoming**, **Today**, **Past**, **Cancelled** and **All** views, search and a product filter. Hover over a row to confirm, mark done or cancel it (cancelling asks you to confirm), or select several to mark done or cancel at once. Use the **Add booking** button at the top to take a booking by phone or in person (see below). Customers see theirs under **My Account > Bookings**, and order emails show the booking time.
 
 
 ## Reminders and calendar files
 
-Customers get a reminder email a set number of hours before a confirmed booking: 24 by default under **Lean > Bookings > Settings**, with an override on each product (0 turns it off). It is a WooCommerce email, so you can change the subject and text or turn it off in WooCommerce > Settings > Emails. It is sent once, moves if the booking time changes, and is not sent for cancelled or refunded bookings. The order confirmation emails and the reminder carry an "Add to calendar" file for Google, Apple or Outlook, and a **Location** set on the product appears in both.
+Customers get a reminder email a set number of hours before a confirmed booking: 24 by default under **Lean > Bookings > Settings > Booking reminders**, with an override on each product (0 turns it off). It is a WooCommerce email, so you can change the subject and text or turn it off in WooCommerce > Settings > Emails. It is sent once, moves if the booking time changes, and is not sent for cancelled or refunded bookings. The order confirmation emails and the reminder carry an "Add to calendar" file for Google, Apple or Outlook, and a **Location** set on the product appears in both.
 
 
 ## Page builders
@@ -91,12 +91,12 @@ Add resources such as "Kayak A" or "Sam (instructor)", each with its own places,
 
 ## Calendar feed and calendar view (1.1.0)
 
-Lean > Bookings > Calendar feed gives a private link for all bookings or one product. Add it to Google Calendar, Apple Calendar or Outlook as a subscribed calendar (one way; calendar apps refresh it every few hours). Customers get an Add to calendar link on their order. The Calendar tab shows bookings by month or week.
+The **Calendar sync** tab of **Lean > Bookings** gives a private link for all bookings or one product. Add it to Google Calendar, Apple Calendar or Outlook as a subscribed calendar (one way; calendar apps refresh it every few hours). Customers get an Add to calendar link on their order. The Calendar tab shows bookings by month or week.
 
 
 ## Deposits (1.2.0)
 
-In the Booking tab tick **Take a deposit** and choose a percentage or a fixed amount. Customers pay the deposit at checkout; the basket shows what is due later. When the booking is a set number of days away (7 by default, in Lean > Bookings > Settings) the customer is emailed a balance order with a pay link for any payment method, with a reminder closer to the date. You can also send the request or mark the balance paid from the bookings list. Bookings made closer than the balance-due days are paid in full.
+In the Booking tab tick **Take a deposit** and choose a percentage or a fixed amount. Customers pay the deposit at checkout; the basket shows what is due later. When the booking is a set number of days away (7 by default, in the **Deposits** card of Lean > Bookings > Settings) the customer is emailed a balance order with a pay link for any payment method, with a reminder closer to the date. You can also send the request or mark the balance paid with the row actions in the bookings list. Bookings made closer than the balance-due days are paid in full.
 
 
 ## Shared resources (1.2.0)
@@ -106,17 +106,17 @@ Add resources used by several products in Lean > Bookings > Resources, then tick
 
 ## Calendar import (1.2.0)
 
-Paste calendar addresses (for example Google Calendar's secret address in iCal format, Apple, Outlook, Airbnb or Booking.com) on a product or a shared resource. Busy times are imported every hour, or straight away with Sync now, and block those times. With the outgoing calendar feed this keeps both calendars in step. Imported times are never sent back out, and the last good copy is kept if a calendar can't be reached. Events shown as available (not busy) don't block. Public holiday calendars mark every day that way, so add holidays to **Closed dates** instead; the sync table tells you how many events were shown as available.
+Paste calendar addresses (for example Google Calendar's secret address in iCal format, Apple, Outlook, Airbnb or Booking.com) on a product or a shared resource. Busy times are imported every hour, or straight away with Sync now, and block those times. With the outgoing calendar feed this keeps both calendars in step. Imported times are never sent back out, and the last good copy is kept if a calendar can't be reached. Events shown as available (not busy) don't block. Public holiday calendars mark every day that way, so add holidays to **Closed dates** instead; the **Calendar sync** tab tells you how many events were shown as available.
 
 
 ## Manual bookings (1.4.0)
 
-Go to **Lean > Bookings > Add booking**. Choose the product, then the date and time (or days), persons and resource, and the customer's email: an existing customer gets it in their account, anyone else is a guest. Then choose **No order** (confirmed at once, no emails), **Order awaiting payment** (the customer is emailed a pay link and the place is held until it is paid or you cancel it) or **Order marked as paid** (sends the usual confirmation and reminder). The price comes from the product, or enter your own. Availability is checked as for customers, apart from the minimum notice; tick **Ignore availability** only when you mean to overbook. Deposits are not used for bookings added here.
+Go to **Lean > Bookings** and click **Add booking** at the top. Choose the product, then the date and time (or days), persons and resource, and the customer's email: an existing customer gets it in their account, anyone else is a guest. Then choose **No order** (confirmed at once, no emails), **Order awaiting payment** (the customer is emailed a pay link and the place is held until it is paid or you cancel it) or **Order marked as paid** (sends the usual confirmation and reminder). The price comes from the product, or enter your own. Availability is checked as for customers, apart from the minimum notice; tick **Ignore availability** only when you mean to overbook. Deposits are not used for bookings added here.
 
 
 ## Customer time zones (1.4.0)
 
-Off by default. Tick **Show time slots in the customer's own time zone** under **Lean > Bookings > Settings**. The product page then shows each slot in the time zone of the customer's browser, with the shop time on hover and in the summary. Bookings are still stored in your shop's time zone, so your admin, calendar and feeds don't change. The basket, order and reminder emails show the time zone with each time, plus the customer's own time when it is different.
+Off by default. Tick **Show time slots in the customer's own time zone** under **Lean > Bookings > Settings > Customer time zones**. The product page then shows each slot in the time zone of the customer's browser, with the shop time on hover and in the summary. Bookings are still stored in your shop's time zone, so your admin, calendar and feeds don't change. The basket, order and reminder emails show the time zone with each time, plus the customer's own time when it is different.
 
 
 ## Reminder retries (1.4.0)

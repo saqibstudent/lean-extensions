@@ -21,7 +21,7 @@ Add a gift message, a delivery date, a PO number or "How did you hear about us?"
 
 ## Requirements
 
-- Version 1.2.0
+- Version 1.2.1
 - WordPress 6.4 or later
 - PHP 7.4 or later
 - WooCommerce 8.9 or later
@@ -35,10 +35,10 @@ Works with Block and classic checkout, any builder.
 
 ## Setting up
 
-1. Go to **Lean > Checkout Fields** and add a field.
+1. Go to **Lean > Checkout Fields** and click **Add field**. Each field opens on its own screen.
 2. Choose the type (short text, long text, dropdown, radio buttons, tick box, date or file upload) and where it goes: contact details, billing or shipping address, or order notes.
-3. Mark it required or optional, add a placeholder and help text, and reorder with the arrows.
-4. Optional: hide or make optional the company name, address line 2 and phone number.
+3. Mark it required or optional and add a placeholder and help text. Back on the **Your fields** tab, drag a row by its handle (or use Move up and Move down) to change the order.
+4. Optional: on the **Standard fields** tab, hide or make optional the company name, address line 2 and phone number.
 
 ## Both checkouts
 
@@ -53,7 +53,7 @@ Each field is added to the block checkout with WooCommerce's own fields API, and
 
 ## Standard fields (1.1.0)
 
-Rename, reorder, make required, optional or hidden the standard billing and shipping fields, in the block and the classic checkout. Email is always required, and country, state and postcode always follow each country's rules, because tax and shipping depend on them. In the block checkout, placeholders and the email field can't be changed.
+On the **Standard fields** tab, rename, reorder, make required, optional or hidden the standard billing and shipping fields, in the block and the classic checkout. Email is always required, and country, state and postcode always follow each country's rules, because tax and shipping depend on them. In the block checkout, placeholders and the email field can't be changed.
 
 
 ## Show a field only when it matters (1.1.0)

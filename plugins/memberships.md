@@ -25,7 +25,7 @@ Create a plan, choose what joins people to it, and decide what members get. Memb
 
 ## Requirements
 
-- Version 1.3.0
+- Version 1.3.1
 - WordPress 6.4 or later
 - PHP 7.4 or later
 - WooCommerce 8.0 or later
@@ -40,7 +40,7 @@ Works with Elementor, Bricks and the block editor (shortcode).
 
 ## Setting up
 
-1. Go to **Lean > Memberships** and add a plan, for example "Gold".
+1. Go to **Lean > Memberships > Plans** and add a plan, for example "Gold".
 2. Choose how people join: buying a product you pick, subscribing with Lean Subscriptions, or being added by hand.
 3. Choose the perks: members-only content, members-only products, and a member discount.
 4. Mark posts, pages, products or whole categories as members-only in their edit screen.
@@ -49,7 +49,7 @@ Works with Elementor, Bricks and the block editor (shortcode).
 
 - **Buy a product**: for example "Gold membership – 1 year". Buying again adds more time.
 - **Subscribe** with Lean Subscriptions: active while the subscription is active, paused if a payment fails, ended when it ends. Each plan chooses what happens while a customer has paused their subscription (see below).
-- **By hand** from Lean > Memberships.
+- **By hand** with the **Add member** button at the top of Lean > Memberships.
 Refunded or cancelled orders end the membership. Memberships with an end date expire automatically.
 
 
@@ -62,7 +62,7 @@ Refunded or cancelled orders end the membership. Memberships with an end date ex
 
 ## Managing members
 
-Lean > Memberships lists every member with filters by plan and status. Pause, cancel or reactivate with one click. Customers see their memberships, status, end date and perks under **My Account > Memberships**.
+The **Members** tab of **Lean > Memberships** lists every member with status views, a plan filter, search and sorting. Pause, Reactivate and Cancel are row actions, and also work on several members at once; cancelling asks you to confirm first. Customers see their memberships, status, end date and perks under **My Account > Memberships**.
 
 
 ## Drip content (1.1.0)
@@ -77,7 +77,7 @@ Tick **Members get shipping at no charge** on a plan, with an optional minimum b
 
 ## Import and export members (1.1.0)
 
-In Lean > Memberships > Members, **Export CSV** downloads the current list. **Import** takes a CSV with email, plan (title or ID) and ends (YYYY-MM-DD or empty), and adds memberships for existing customers only; every skipped row is listed with the reason.
+At the top of **Lean > Memberships**, **Export CSV** downloads the current list of members. **Import CSV** takes a CSV with email, plan (title or ID) and ends (YYYY-MM-DD or empty), and adds memberships for existing customers only; every skipped row is listed with the reason.
 
 
 ## Teams (1.2.0)

@@ -21,7 +21,7 @@ Engraving text, a choice of font, gift wrap, a logo upload, a size that sets the
 
 ## Requirements
 
-- Version 1.2.0
+- Version 1.2.1
 - WordPress 6.4 or later
 - PHP 7.4 or later
 - WooCommerce 8.0 or later
@@ -38,7 +38,7 @@ Works with Elementor, Bricks and the block editor (native widget, element and bl
 
 ## Setting up
 
-1. Go to **Lean > Product Add-Ons > Add group**.
+1. Go to **Lean > Product Add-Ons** and click **Add group** at the top of the **Field groups** tab.
 2. Add fields: text, number, date, dropdown, radio, checkboxes, swatches, file upload, "customer sets the price", headings and notes.
 3. Set a price on each option if it costs extra.
 4. Choose where the group applies: every product, categories, or chosen products. Then publish.

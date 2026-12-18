@@ -26,7 +26,7 @@ Every product a change will touch is saved with its old and new price first. Cha
 
 ## Requirements
 
-- Version 1.1.0
+- Version 1.1.1
 - WordPress 6.4 or later
 - PHP 7.4 or later
 - WooCommerce 8.0 or later
@@ -40,7 +40,7 @@ Works with Works with any theme or builder.
 
 ## Setting up
 
-1. Go to **Lean > Bulk Prices** and start a new price change.
+1. Go to **Lean > Bulk Prices** and open the **New price change** tab.
 2. Choose what to change: up or down by a percentage or amount, set an exact price, or put products on sale.
 3. Choose which products: categories, tags, name or SKU contains, attribute values, chosen products, product type, a price range, stock status, on sale or on sale right now.
 4. Click **Preview** to see the first 50 changes and the total, then start now or schedule it.
@@ -62,7 +62,7 @@ Start at a date and time, and put the old prices back automatically later (weeke
 
 ## History
 
-See every change, who made it, and download a CSV of each product's old and new prices.
+The **History** tab lists every change with status views, search and live progress, and who made it. Hover over a change to pause, resume, undo or cancel it, or download a CSV of each product's old and new prices. Undo and Cancel ask you to confirm first.
 
 
 ## More product types (1.1.0)
@@ -72,7 +72,7 @@ External (affiliate) and grouped products can be changed as well as simple and v
 
 ## Repeating changes (1.1.0)
 
-Set a start time, a time to put the old prices back, and **Repeat**: every day or every week. For example, every weekend: start Friday 18:00, put prices back Monday 00:00, repeat every week. Each run works from the prices at that moment, so a 20% sale never becomes 40%. **Stop repeating** in History ends the series after the current run.
+Set a start time, a time to put the old prices back, and **Repeat**: every day or every week. For example, every weekend: start Friday 18:00, put prices back Monday 00:00, repeat every week. Each run works from the prices at that moment, so a 20% sale never becomes 40%. The **Stop repeating** row action on the History tab ends the series after the current run.
 
 
 ## CSV import (1.1.0)
